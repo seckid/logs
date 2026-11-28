@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T16:03:16.611142Z",
+  "generated_at": "2026-11-28T17:06:43.348767Z",
   "period_days": 90,
-  "total_events": 1897027,
-  "unique_ips": 169830,
+  "total_events": 1900287,
+  "unique_ips": 169832,
   "honeypots": [
     "bigippot:honeypot-01",
     "centrestackpot:honeypot-01",
@@ -21,15 +21,15 @@
   ],
   "totals_by_source": {
     "front:honeypot-01": 78825,
-    "sshppot:honeypot-01": 186365,
-    "bigippot:honeypot-01": 75988,
-    "fortipot:honeypot-01": 339346,
+    "sshppot:honeypot-01": 186367,
+    "bigippot:honeypot-01": 75994,
+    "fortipot:honeypot-01": 339353,
     "sharepointpot:honeypot-01": 1810,
-    "centrestackpot:honeypot-01": 17969,
-    "collector:threatapp-01": 874009,
+    "centrestackpot:honeypot-01": 17979,
+    "collector:threatapp-01": 874041,
     "ivantipot:honeypot-01": 12844,
-    "panospot:honeypot-01": 254760,
-    "citrixpot:honeypot-01": 41322,
+    "panospot:honeypot-01": 257951,
+    "citrixpot:honeypot-01": 41327,
     "phppot:honeypot-01": 1392,
     "nodepot:honeypot-01": 8692,
     "moveitpot:honeypot-01": 1751,
@@ -1054,11 +1054,11 @@
       "moveitpot:honeypot-01": 48,
       "sshppot:honeypot-01": 195,
       "ivantipot:honeypot-01": 142,
-      "collector:threatapp-01": 11531,
+      "collector:threatapp-01": 11562,
       "nodepot:honeypot-01": 75,
       "bigippot:honeypot-01": 28635,
       "owapot:honeypot-01": 63,
-      "total": 72877
+      "total": 72908
     },
     "2026-11-26": {
       "centrestackpot:honeypot-01": 296,
@@ -1094,26 +1094,26 @@
     },
     "2026-11-28": {
       "moveitpot:honeypot-01": 42,
-      "citrixpot:honeypot-01": 54,
+      "citrixpot:honeypot-01": 59,
       "phppot:honeypot-01": 35,
-      "collector:threatapp-01": 7652,
+      "collector:threatapp-01": 7653,
       "nodepot:honeypot-01": 49,
-      "sshppot:honeypot-01": 111,
-      "panospot:honeypot-01": 18214,
+      "sshppot:honeypot-01": 113,
+      "panospot:honeypot-01": 21398,
       "front:honeypot-01": 153,
-      "centrestackpot:honeypot-01": 415,
-      "bigippot:honeypot-01": 421,
+      "centrestackpot:honeypot-01": 425,
+      "bigippot:honeypot-01": 427,
       "ivantipot:honeypot-01": 109,
       "owapot:honeypot-01": 35,
-      "fortipot:honeypot-01": 7246,
-      "total": 34536
+      "fortipot:honeypot-01": 7253,
+      "total": 37751
     }
   },
   "top_credentials": [
     {
       "username": "support",
       "password": "support",
-      "count": 1499
+      "count": 1500
     },
     {
       "username": "root",
@@ -1123,7 +1123,7 @@
     {
       "username": "admin",
       "password": "(empty)",
-      "count": 950
+      "count": 954
     },
     {
       "username": "admin",
@@ -1368,11 +1368,11 @@
     },
     {
       "username": "admin",
-      "count": 2620
+      "count": 2624
     },
     {
       "username": "support",
-      "count": 1499
+      "count": 1500
     },
     {
       "username": "user",
@@ -1434,11 +1434,11 @@
   "top_passwords": [
     {
       "password": "(empty)",
-      "count": 2175
+      "count": 2179
     },
     {
       "password": "support",
-      "count": 1499
+      "count": 1500
     },
     {
       "password": "admin",
@@ -1515,12 +1515,12 @@
   ],
   "brute_force": {
     "summary": {
-      "attempt_count": 682830,
+      "attempt_count": 684663,
       "unique_ips": 7711,
-      "unique_pairs": 193881,
+      "unique_pairs": 194339,
       "success_count": 1840,
-      "failure_count": 98870,
-      "unknown_outcome_count": 582120
+      "failure_count": 98872,
+      "unknown_outcome_count": 583951
     },
     "top_source_ips": [
       {
@@ -1876,7 +1876,7 @@
         "ip": "23.94.145.88",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1555,
+        "attempt_count": 1587,
         "unique_usernames": 75,
         "unique_passwords": 8,
         "honeypots": [
@@ -1884,14 +1884,14 @@
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-19T22:32:32.077Z",
-        "last_seen": "2026-11-28T15:58:01.087623Z",
+        "last_seen": "2026-11-28T17:03:02.274881Z",
         "success_count": 0
       },
       {
         "ip": "96.62.71.90",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1549,
+        "attempt_count": 1581,
         "unique_usernames": 75,
         "unique_passwords": 7,
         "honeypots": [
@@ -1899,179 +1899,263 @@
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-18T02:22:52.235Z",
-        "last_seen": "2026-11-28T15:57:44.511701Z",
-        "success_count": 0
-      },
-      {
-        "ip": "96.62.71.89",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1548,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T09:55:40.722119Z",
-        "last_seen": "2026-11-28T15:59:24.019841Z",
+        "last_seen": "2026-11-28T17:03:42.992630Z",
         "success_count": 0
       },
       {
         "ip": "151.243.18.101",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1548,
+        "attempt_count": 1580,
         "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:47.505895Z",
-        "last_seen": "2026-11-28T15:55:43.080719Z",
+        "last_seen": "2026-11-28T17:01:13.499028Z",
         "success_count": 0
       },
       {
         "ip": "23.94.252.131",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1548,
+        "attempt_count": 1580,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:24.502848Z",
-        "last_seen": "2026-11-28T15:57:22.876921Z",
+        "last_seen": "2026-11-28T17:01:27.305976Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.229",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1548,
+        "attempt_count": 1580,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:20:17.799397Z",
-        "last_seen": "2026-11-28T15:57:40.473698Z",
+        "last_seen": "2026-11-28T17:02:21.333528Z",
         "success_count": 0
       },
       {
         "ip": "23.94.252.141",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1547,
+        "attempt_count": 1579,
         "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:54:03.406500Z",
-        "last_seen": "2026-11-28T15:58:25.054439Z",
+        "last_seen": "2026-11-28T17:04:08.374704Z",
         "success_count": 0
       },
       {
         "ip": "87.58.199.44",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1547,
+        "attempt_count": 1579,
         "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:02:15.142075Z",
-        "last_seen": "2026-11-28T15:57:44.870958Z",
+        "last_seen": "2026-11-28T17:02:55.400665Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.230",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1545,
+        "attempt_count": 1577,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:15:55.015331Z",
-        "last_seen": "2026-11-28T15:59:35.940452Z",
+        "last_seen": "2026-11-28T17:04:23.797781Z",
+        "success_count": 0
+      },
+      {
+        "ip": "96.62.71.89",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1576,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:55:40.722119Z",
+        "last_seen": "2026-11-28T16:59:00.719015Z",
         "success_count": 0
       },
       {
         "ip": "2.27.160.84",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1544,
+        "attempt_count": 1572,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:44.152246Z",
-        "last_seen": "2026-11-28T16:01:14.284583Z",
+        "last_seen": "2026-11-28T17:00:54.908400Z",
         "success_count": 0
       },
       {
         "ip": "2.27.160.67",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1539,
+        "attempt_count": 1571,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:45.480748Z",
-        "last_seen": "2026-11-28T15:53:38.732988Z",
+        "last_seen": "2026-11-28T17:02:29.690651Z",
         "success_count": 0
       },
       {
         "ip": "2.27.160.77",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1539,
+        "attempt_count": 1571,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:12:24.129885Z",
-        "last_seen": "2026-11-28T15:53:10.445551Z",
+        "last_seen": "2026-11-28T17:01:50.117791Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.194",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1536,
+        "attempt_count": 1564,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:34.904378Z",
-        "last_seen": "2026-11-28T15:55:50.822703Z",
+        "last_seen": "2026-11-28T16:56:12.476586Z",
         "success_count": 0
       },
       {
         "ip": "87.58.199.46",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1532,
+        "attempt_count": 1564,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:21:21.941363Z",
-        "last_seen": "2026-11-28T15:56:37.441126Z",
+        "last_seen": "2026-11-28T17:02:07.563951Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.138",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1561,
+        "unique_usernames": 73,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T10:19:38.688867Z",
+        "last_seen": "2026-11-28T17:04:16.252182Z",
+        "success_count": 0
+      },
+      {
+        "ip": "94.26.0.168",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1556,
+        "unique_usernames": 73,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T10:14:55.634360Z",
+        "last_seen": "2026-11-28T16:58:51.184738Z",
+        "success_count": 0
+      },
+      {
+        "ip": "93.152.206.227",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1546,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:57:12.179910Z",
+        "last_seen": "2026-11-28T16:56:54.870530Z",
+        "success_count": 0
+      },
+      {
+        "ip": "151.240.151.59",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1539,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:58:44.441461Z",
+        "last_seen": "2026-11-28T17:00:53.858322Z",
+        "success_count": 0
+      },
+      {
+        "ip": "87.58.199.35",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1535,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:56:58.363124Z",
+        "last_seen": "2026-11-28T17:03:12.334249Z",
+        "success_count": 0
+      },
+      {
+        "ip": "93.152.211.44",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1533,
+        "unique_usernames": 73,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T10:14:07.543179Z",
+        "last_seen": "2026-11-28T17:01:34.372763Z",
+        "success_count": 0
+      },
+      {
+        "ip": "93.152.211.28",
         "asn": null,
         "asn_name": null,
         "attempt_count": 1529,
@@ -2080,26 +2164,54 @@
         "honeypots": [
           "panospot:honeypot-01"
         ],
-        "first_seen": "2026-11-22T10:19:38.688867Z",
-        "last_seen": "2026-11-28T15:56:14.762828Z",
+        "first_seen": "2026-11-22T10:20:18.792169Z",
+        "last_seen": "2026-11-28T16:56:52.350155Z",
         "success_count": 0
       },
       {
-        "ip": "94.26.0.168",
+        "ip": "96.62.224.5",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1528,
-        "unique_usernames": 73,
+        "attempt_count": 1526,
+        "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
-        "first_seen": "2026-11-22T10:14:55.634360Z",
-        "last_seen": "2026-11-28T15:58:59.779276Z",
+        "first_seen": "2026-11-22T10:11:28.130564Z",
+        "last_seen": "2026-11-28T16:56:49.727481Z",
         "success_count": 0
       },
       {
-        "ip": "93.152.206.227",
+        "ip": "2.27.248.61",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1524,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:53:56.826562Z",
+        "last_seen": "2026-11-28T17:04:37.197314Z",
+        "success_count": 0
+      },
+      {
+        "ip": "93.152.206.247",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1519,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:57:56.508511Z",
+        "last_seen": "2026-11-28T16:59:47.165138Z",
+        "success_count": 0
+      },
+      {
+        "ip": "96.62.224.66",
         "asn": null,
         "asn_name": null,
         "attempt_count": 1518,
@@ -2108,12 +2220,12 @@
         "honeypots": [
           "panospot:honeypot-01"
         ],
-        "first_seen": "2026-11-22T09:57:12.179910Z",
-        "last_seen": "2026-11-28T15:55:40.634921Z",
+        "first_seen": "2026-11-22T10:05:08.504146Z",
+        "last_seen": "2026-11-28T17:00:16.715792Z",
         "success_count": 0
       },
       {
-        "ip": "151.240.151.59",
+        "ip": "94.26.83.113",
         "asn": null,
         "asn_name": null,
         "attempt_count": 1511,
@@ -2122,120 +2234,8 @@
         "honeypots": [
           "panospot:honeypot-01"
         ],
-        "first_seen": "2026-11-22T09:58:44.441461Z",
-        "last_seen": "2026-11-28T15:59:45.666800Z",
-        "success_count": 0
-      },
-      {
-        "ip": "87.58.199.35",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1503,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T09:56:58.363124Z",
-        "last_seen": "2026-11-28T15:57:06.737450Z",
-        "success_count": 0
-      },
-      {
-        "ip": "93.152.211.44",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1502,
-        "unique_usernames": 73,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T10:14:07.543179Z",
-        "last_seen": "2026-11-28T15:53:07.001600Z",
-        "success_count": 0
-      },
-      {
-        "ip": "93.152.211.28",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1501,
-        "unique_usernames": 73,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T10:20:18.792169Z",
-        "last_seen": "2026-11-28T15:56:52.790407Z",
-        "success_count": 0
-      },
-      {
-        "ip": "96.62.224.5",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1498,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T10:11:28.130564Z",
-        "last_seen": "2026-11-28T15:59:25.027145Z",
-        "success_count": 0
-      },
-      {
-        "ip": "2.27.248.61",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1492,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T09:53:56.826562Z",
-        "last_seen": "2026-11-28T15:55:12.342082Z",
-        "success_count": 0
-      },
-      {
-        "ip": "93.152.206.247",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1491,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T09:57:56.508511Z",
-        "last_seen": "2026-11-28T15:59:20.151896Z",
-        "success_count": 0
-      },
-      {
-        "ip": "96.62.224.66",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1490,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T10:05:08.504146Z",
-        "last_seen": "2026-11-28T16:00:40.464735Z",
-        "success_count": 0
-      },
-      {
-        "ip": "94.26.0.87",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1482,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T10:13:45.930151Z",
-        "last_seen": "2026-11-28T15:59:29.281458Z",
+        "first_seen": "2026-11-22T10:05:32.395495Z",
+        "last_seen": "2026-11-28T17:04:43.098175Z",
         "success_count": 0
       }
     ],
@@ -2593,7 +2593,7 @@
         "ip": "23.94.145.88",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1555,
+        "attempt_count": 1587,
         "unique_usernames": 75,
         "unique_passwords": 8,
         "honeypots": [
@@ -2601,14 +2601,14 @@
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-19T22:32:32.077Z",
-        "last_seen": "2026-11-28T15:58:01.087623Z",
+        "last_seen": "2026-11-28T17:03:02.274881Z",
         "success_count": 0
       },
       {
         "ip": "96.62.71.90",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1549,
+        "attempt_count": 1581,
         "unique_usernames": 75,
         "unique_passwords": 7,
         "honeypots": [
@@ -2616,203 +2616,203 @@
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-18T02:22:52.235Z",
-        "last_seen": "2026-11-28T15:57:44.511701Z",
-        "success_count": 0
-      },
-      {
-        "ip": "96.62.71.89",
-        "asn": null,
-        "asn_name": null,
-        "attempt_count": 1548,
-        "unique_usernames": 74,
-        "unique_passwords": 6,
-        "honeypots": [
-          "panospot:honeypot-01"
-        ],
-        "first_seen": "2026-11-22T09:55:40.722119Z",
-        "last_seen": "2026-11-28T15:59:24.019841Z",
+        "last_seen": "2026-11-28T17:03:42.992630Z",
         "success_count": 0
       },
       {
         "ip": "151.243.18.101",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1548,
+        "attempt_count": 1580,
         "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:47.505895Z",
-        "last_seen": "2026-11-28T15:55:43.080719Z",
+        "last_seen": "2026-11-28T17:01:13.499028Z",
         "success_count": 0
       },
       {
         "ip": "23.94.252.131",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1548,
+        "attempt_count": 1580,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:24.502848Z",
-        "last_seen": "2026-11-28T15:57:22.876921Z",
+        "last_seen": "2026-11-28T17:01:27.305976Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.229",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1548,
+        "attempt_count": 1580,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:20:17.799397Z",
-        "last_seen": "2026-11-28T15:57:40.473698Z",
+        "last_seen": "2026-11-28T17:02:21.333528Z",
         "success_count": 0
       },
       {
         "ip": "23.94.252.141",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1547,
+        "attempt_count": 1579,
         "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:54:03.406500Z",
-        "last_seen": "2026-11-28T15:58:25.054439Z",
+        "last_seen": "2026-11-28T17:04:08.374704Z",
         "success_count": 0
       },
       {
         "ip": "87.58.199.44",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1547,
+        "attempt_count": 1579,
         "unique_usernames": 74,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:02:15.142075Z",
-        "last_seen": "2026-11-28T15:57:44.870958Z",
+        "last_seen": "2026-11-28T17:02:55.400665Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.230",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1545,
+        "attempt_count": 1577,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:15:55.015331Z",
-        "last_seen": "2026-11-28T15:59:35.940452Z",
+        "last_seen": "2026-11-28T17:04:23.797781Z",
+        "success_count": 0
+      },
+      {
+        "ip": "96.62.71.89",
+        "asn": null,
+        "asn_name": null,
+        "attempt_count": 1576,
+        "unique_usernames": 74,
+        "unique_passwords": 6,
+        "honeypots": [
+          "panospot:honeypot-01"
+        ],
+        "first_seen": "2026-11-22T09:55:40.722119Z",
+        "last_seen": "2026-11-28T16:59:00.719015Z",
         "success_count": 0
       },
       {
         "ip": "2.27.160.84",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1544,
+        "attempt_count": 1572,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:44.152246Z",
-        "last_seen": "2026-11-28T16:01:14.284583Z",
+        "last_seen": "2026-11-28T17:00:54.908400Z",
         "success_count": 0
       },
       {
         "ip": "2.27.160.67",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1539,
+        "attempt_count": 1571,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:45.480748Z",
-        "last_seen": "2026-11-28T15:53:38.732988Z",
+        "last_seen": "2026-11-28T17:02:29.690651Z",
         "success_count": 0
       },
       {
         "ip": "2.27.160.77",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1539,
+        "attempt_count": 1571,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:12:24.129885Z",
-        "last_seen": "2026-11-28T15:53:10.445551Z",
+        "last_seen": "2026-11-28T17:01:50.117791Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.194",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1536,
+        "attempt_count": 1564,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:34.904378Z",
-        "last_seen": "2026-11-28T15:55:50.822703Z",
+        "last_seen": "2026-11-28T16:56:12.476586Z",
         "success_count": 0
       },
       {
         "ip": "87.58.199.46",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1532,
+        "attempt_count": 1564,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:21:21.941363Z",
-        "last_seen": "2026-11-28T15:56:37.441126Z",
+        "last_seen": "2026-11-28T17:02:07.563951Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.138",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1529,
+        "attempt_count": 1561,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:19:38.688867Z",
-        "last_seen": "2026-11-28T15:56:14.762828Z",
+        "last_seen": "2026-11-28T17:04:16.252182Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.168",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 1528,
+        "attempt_count": 1556,
         "unique_usernames": 73,
         "unique_passwords": 6,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:14:55.634360Z",
-        "last_seen": "2026-11-28T15:58:59.779276Z",
+        "last_seen": "2026-11-28T16:58:51.184738Z",
         "success_count": 0
       }
     ],
@@ -2820,7 +2820,7 @@
       {
         "username": "support",
         "password": "support",
-        "count": 1499,
+        "count": 1500,
         "sources": [
           "fortipot:honeypot-01",
           "panospot:honeypot-01",
@@ -2841,7 +2841,7 @@
       {
         "username": "admin",
         "password": "(empty)",
-        "count": 950,
+        "count": 954,
         "sources": [
           "bigippot:honeypot-01",
           "citrixpot:honeypot-01",
@@ -3317,11 +3317,11 @@
   "top_user_agents": [
     {
       "user_agent": "workroom-data-collector/1",
-      "count": 874009
+      "count": 874041
     },
     {
       "user_agent": "Mozilla/5.0",
-      "count": 396600
+      "count": 396604
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -3329,19 +3329,19 @@
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-      "count": 21648
+      "count": 21649
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-      "count": 13997
+      "count": 13999
     }
   ],
   "method_counts": {
-    "COLLECT": 874009,
-    "POST": 587152,
-    "GET": 229057,
-    "SSH": 186364,
-    "CONNECT": 971,
+    "COLLECT": 874041,
+    "POST": 590371,
+    "GET": 229076,
+    "SSH": 186366,
+    "CONNECT": 976,
     "HEAD": 570,
     "PRI": 487,
     "OPTIONS": 452,
@@ -3825,12 +3825,12 @@
     {
       "path": "/",
       "source": "sshppot:honeypot-01",
-      "count": 184994
+      "count": 184996
     },
     {
       "path": "/global-protect/login.esp",
       "source": "panospot:honeypot-01",
-      "count": 105807
+      "count": 106266
     },
     {
       "path": "/logincheck",
@@ -3840,22 +3840,22 @@
     {
       "path": "/global-protect/getconfig.esp",
       "source": "panospot:honeypot-01",
-      "count": 48134
+      "count": 49053
     },
     {
       "path": "/ssl-vpn/getconfig.esp",
       "source": "panospot:honeypot-01",
-      "count": 47960
+      "count": 48878
     },
     {
       "path": "/ssl-vpn/login.esp",
       "source": "panospot:honeypot-01",
-      "count": 24308
+      "count": 24768
     },
     {
       "path": "/",
       "source": "fortipot:honeypot-01",
-      "count": 8698
+      "count": 8700
     },
     {
       "path": "/remote/login",
@@ -3865,12 +3865,12 @@
     {
       "path": "/",
       "source": "centrestackpot:honeypot-01",
-      "count": 5130
+      "count": 5133
     },
     {
       "path": "/",
       "source": "bigippot:honeypot-01",
-      "count": 4973
+      "count": 4974
     },
     {
       "path": "/dana-na/auth/url_default/welcome.cgi",
@@ -3885,17 +3885,17 @@
     {
       "path": "/tmui/login.jsp",
       "source": "bigippot:honeypot-01",
-      "count": 3038
+      "count": 3039
     },
     {
       "path": "/",
       "source": "citrixpot:honeypot-01",
-      "count": 2878
+      "count": 2879
     },
     {
       "path": "/logon/LogonPoint/index.html",
       "source": "citrixpot:honeypot-01",
-      "count": 1965
+      "count": 1966
     },
     {
       "path": "/vpn/xml",
@@ -4095,7 +4095,7 @@
     },
     {
       "cve": "CVE-2022-1388",
-      "count": 435,
+      "count": 439,
       "sources": [
         "bigippot:honeypot-01"
       ],
@@ -4578,7 +4578,7 @@
     }
   ],
   "cve_severity_counts": {
-    "Critical": 6818,
+    "Critical": 6822,
     "High": 6618
   },
   "top_asns": [
@@ -4608,7 +4608,7 @@
       "name": "Cloudflare, Inc.",
       "country": "US",
       "ip_count": 7859,
-      "event_count": 47758
+      "event_count": 47762
     },
     {
       "asn": "AS41032",
@@ -4634,9 +4634,9 @@
     {
       "asn": "AS396982",
       "name": "Google LLC",
-      "country": "TW",
-      "ip_count": 916,
-      "event_count": 21972
+      "country": "BE",
+      "ip_count": 917,
+      "event_count": 21976
     },
     {
       "asn": "AS48090",
@@ -4727,9 +4727,9 @@
     {
       "asn": "AS396982",
       "name": "Google LLC",
-      "country": "TW",
+      "country": "BE",
       "score": 100.0,
-      "event_count": 21972,
+      "event_count": 21976,
       "credential_events": 127,
       "cve_events": 82
     },
@@ -4906,19 +4906,19 @@
     }
   ],
   "events_by_country": {
-    "NL": 263709,
+    "NL": 263712,
     "DE": 153274,
-    "US": 134323,
+    "US": 134329,
     "IQ": 45751,
     "HK": 33181,
-    "TW": 22521,
+    "BE": 23590,
     "SG": 16021,
     "CA": 14431,
     "ID": 13903,
     "CN": 13057,
     "TR": 9342,
     "FR": 6701,
-    "PL": 6640,
+    "PL": 6641,
     "RO": 5555,
     "AU": 4879,
     "RU": 4307,
@@ -4929,15 +4929,15 @@
     "FI": 2421,
     "BG": 2193,
     "JP": 1908,
-    "BE": 1614,
     "VN": 991,
     "ES": 967,
     "DK": 881,
     "CY": 867,
-    "SI": 832,
+    "SI": 833,
     "SE": 764,
     "IT": 689,
     "BR": 662,
+    "TW": 549,
     "CH": 524,
     "PK": 495,
     "TH": 381,
