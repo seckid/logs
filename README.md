@@ -6,6 +6,7 @@ Artifacts written hourly by threatapp-01 (`generate_and_upload_stats.py`):
 |------|----------|
 | `stats/stats.json` | Totals, CVE attempts, top credentials/UAs/paths, `brute_force` campaigns, slim `bad_asns` |
 | `stats/bad_asns.json` | Scored ASN list from honeypot activity (credential/CVE density, multi-pot) |
+| `reports/briefing.json` | 7-day actionable briefing: CVE volume, hostile ASNs, and a narrative that only restates those counts. No passwords. |
 | `misp/` | Daily CVE MISP events (separate job) |
 
 ## `brute_force` (inside `stats.json`)
