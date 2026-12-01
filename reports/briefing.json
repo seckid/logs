@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-01T08:42:42.724752Z",
+  "period_days": 7,
+  "requests": 470512,
+  "headline": "8 CVEs and 8 ASNs to review",
+  "paragraphs": [
+    "The last 7 days recorded 470512 honeypot events.",
+    "CVE counts are detection-rule matches. They are not confirmed compromises.",
+    "ASNs with the strongest credential or CVE density: AS396982 Google LLC, AS45102 Alibaba (US) Technology Co., Ltd., AS14061 DigitalOcean, LLC."
+  ],
+  "actions": [
+    "Review AS396982 (Google LLC): 22477 events, 127 credential, 84 CVE.",
+    "CVE-2026-104935 is the highest volume (2871 matches) on ivantipot:honeypot-01."
+  ],
+  "cves": [
+    {
+      "cve": "CVE-2026-104935",
+      "count": 2871,
+      "severity": "High",
+      "sources": [
+        "ivantipot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2017-9841",
+      "count": 2356,
+      "severity": "Critical",
+      "sources": [
+        "bigippot:honeypot-01",
+        "sharepointpot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2019-19781",
+      "count": 1789,
+      "severity": "High",
+      "sources": [
+        "citrixpot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2026-111497",
+      "count": 1659,
+      "severity": "High",
+      "sources": [
+        "nodepot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2025-22457",
+      "count": 1407,
+      "severity": "Critical",
+      "sources": [
+        "ivantipot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2026-88771",
+      "count": 898,
+      "severity": "Critical",
+      "sources": [
+        "citrixpot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2024-4577",
+      "count": 790,
+      "severity": "Critical",
+      "sources": [
+        "bigippot:honeypot-01",
+        "front:honeypot-01",
+        "ivantipot:honeypot-01",
+        "sharepointpot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2022-1388",
+      "count": 590,
+      "severity": "Critical",
+      "sources": [
+        "bigippot:honeypot-01"
+      ]
+    }
+  ],
+  "asns": [
+    {
+      "asn": "AS396982",
+      "name": "Google LLC",
+      "country": "HK",
+      "score": 100.0,
+      "event_count": 22477,
+      "credential_events": 127,
+      "cve_events": 84
+    },
+    {
+      "asn": "AS45102",
+      "name": "Alibaba (US) Technology Co., Ltd.",
+      "country": "HK",
+      "score": 100.0,
+      "event_count": 15566,
+      "credential_events": 13523,
+      "cve_events": 114
+    },
+    {
+      "asn": "AS14061",
+      "name": "DigitalOcean, LLC",
+      "country": "US",
+      "score": 98.49,
+      "event_count": 4244,
+      "credential_events": 1909,
+      "cve_events": 135
+    },
+    {
+      "asn": "AS31898",
+      "name": "Oracle Corporation",
+      "country": "BR",
+      "score": 94.86,
+      "event_count": 2429,
+      "credential_events": 575,
+      "cve_events": 84
+    },
+    {
+      "asn": "AS135377",
+      "name": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "country": "HK",
+      "score": 92.92,
+      "event_count": 1462,
+      "credential_events": 336,
+      "cve_events": 180
+    },
+    {
+      "asn": "AS132203",
+      "name": "Tencent Building, Kejizhongyi Avenue",
+      "country": "DE",
+      "score": 91.7,
+      "event_count": 850,
+      "credential_events": 287,
+      "cve_events": 49
+    },
+    {
+      "asn": "AS44589",
+      "name": "DIGITAL NETWORK S.R.L.",
+      "country": "NL",
+      "score": 91.6,
+      "event_count": 45333,
+      "credential_events": 45036,
+      "cve_events": 27
+    },
+    {
+      "asn": "AS51167",
+      "name": "Contabo GmbH",
+      "country": "FR",
+      "score": 91.32,
+      "event_count": 659,
+      "credential_events": 162,
+      "cve_events": 90
+    }
+  ],
+  "narrative": "",
+  "facts_hash": "e8b1cfa1fb09cce4"
+}
