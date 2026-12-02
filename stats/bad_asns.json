@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:07:29.339208Z",
+  "generated_at": "2026-12-02T15:09:40.911887Z",
   "period_days": 90,
   "asns": [
     {
@@ -127,12 +127,12 @@
     },
     {
       "asn": "AS135377",
-      "name": "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      "name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
       "country": "HK",
-      "score": 92.92,
-      "event_count": 1462,
-      "ip_count": 143,
-      "credential_events": 336,
+      "score": 92.98,
+      "event_count": 1488,
+      "ip_count": 150,
+      "credential_events": 342,
       "cve_events": 180,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -152,18 +152,18 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=336",
+        "credential_events=342",
         "cve_events=180",
         "multi_honeypot=14"
       ]
     },
     {
       "asn": "AS132203",
-      "name": "Tencent Building, Kejizhongyi Avenue",
-      "country": "SG",
-      "score": 91.7,
-      "event_count": 852,
-      "ip_count": 176,
+      "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
+      "country": "CN",
+      "score": 91.71,
+      "event_count": 854,
+      "ip_count": 177,
       "credential_events": 287,
       "cve_events": 49,
       "honeypots": [
@@ -206,8 +206,8 @@
     },
     {
       "asn": "AS51167",
-      "name": "Contabo GmbH",
-      "country": "FR",
+      "name": "CONTABO Contabo GmbH",
+      "country": "DE",
       "score": 91.32,
       "event_count": 660,
       "ip_count": 134,
@@ -273,8 +273,8 @@
     },
     {
       "asn": "AS150436",
-      "name": "Byteplus Pte. Ltd.",
-      "country": "HK",
+      "name": "BYTEPLUS-AS-AP - Byteplus Pte. Ltd.",
+      "country": "SG",
       "score": 85.47,
       "event_count": 236,
       "ip_count": 12,
@@ -294,8 +294,8 @@
     },
     {
       "asn": "AS212238",
-      "name": "Datacamp Limited",
-      "country": "SE",
+      "name": "CDNEXT Datacamp Limited",
+      "country": "GB",
       "score": 83.32,
       "event_count": 1408,
       "ip_count": 34,
@@ -343,6 +343,30 @@
       ]
     },
     {
+      "asn": "AS4760",
+      "name": "HKTIMS-AP - HKT Limited",
+      "country": "HK",
+      "score": 77.5,
+      "event_count": 98,
+      "ip_count": 26,
+      "credential_events": 57,
+      "cve_events": 36,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "citrixpot:honeypot-01",
+        "collector:threatapp-01",
+        "fortipot:honeypot-01",
+        "ivantipot:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=57",
+        "cve_events=36",
+        "multi_honeypot=6"
+      ]
+    },
+    {
       "asn": "AS11664",
       "name": "Techtel LMDS Comunicaciones Interactivas S.A.",
       "country": "AR",
@@ -360,6 +384,28 @@
         "credential_events=73",
         "cve_events=42",
         "multi_honeypot=2"
+      ]
+    },
+    {
+      "asn": "AS55933",
+      "name": "CLOUDIE-AS-AP - Cloudie Limited",
+      "country": "HK",
+      "score": 73.05,
+      "event_count": 2526,
+      "ip_count": 50,
+      "credential_events": 188,
+      "cve_events": 10,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "collector:threatapp-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=188",
+        "cve_events=10",
+        "multi_honeypot=4"
       ]
     },
     {
@@ -555,23 +601,25 @@
     },
     {
       "asn": "AS37963",
-      "name": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
       "country": "CN",
       "score": 70.0,
-      "event_count": 9650,
-      "ip_count": 139,
-      "credential_events": 9477,
+      "event_count": 9675,
+      "ip_count": 141,
+      "credential_events": 9499,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
+        "citrixpot:honeypot-01",
         "collector:threatapp-01",
         "ivantipot:honeypot-01",
+        "nodepot:honeypot-01",
         "sshppot:honeypot-01"
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=9477",
-        "multi_honeypot=4"
+        "credential_events=9499",
+        "multi_honeypot=6"
       ]
     },
     {
@@ -598,27 +646,6 @@
       ]
     },
     {
-      "asn": "AS55933",
-      "name": "Cloudie Limited",
-      "country": "HK",
-      "score": 68.05,
-      "event_count": 2525,
-      "ip_count": 49,
-      "credential_events": 188,
-      "cve_events": 10,
-      "honeypots": [
-        "centrestackpot:honeypot-01",
-        "collector:threatapp-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=188",
-        "cve_events=10",
-        "multi_honeypot=3"
-      ]
-    },
-    {
       "asn": "AS213790",
       "name": "Limited Network LTD",
       "country": "LT",
@@ -639,6 +666,30 @@
       "reasons": [
         "credential_events=2252",
         "cve_events=2",
+        "multi_honeypot=6"
+      ]
+    },
+    {
+      "asn": "AS45090",
+      "name": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "score": 65.61,
+      "event_count": 303,
+      "ip_count": 130,
+      "credential_events": 30,
+      "cve_events": 68,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "collector:threatapp-01",
+        "front:honeypot-01",
+        "sharepointpot:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=30",
+        "cve_events=68",
         "multi_honeypot=6"
       ]
     },
@@ -692,6 +743,29 @@
       ]
     },
     {
+      "asn": "AS4837",
+      "name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
+      "country": "CN",
+      "score": 63.48,
+      "event_count": 141,
+      "ip_count": 50,
+      "credential_events": 86,
+      "cve_events": 4,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "citrixpot:honeypot-01",
+        "collector:threatapp-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=86",
+        "cve_events=4",
+        "multi_honeypot=5"
+      ]
+    },
+    {
       "asn": "AS208137",
       "name": "Feo Prest SRL",
       "country": "NL",
@@ -709,6 +783,27 @@
       "ai_threat_level": null,
       "reasons": [
         "credential_events=125",
+        "multi_honeypot=4"
+      ]
+    },
+    {
+      "asn": "AS3462",
+      "name": "HINET - Data Communication Business Group",
+      "country": "TW",
+      "score": 62.61,
+      "event_count": 1305,
+      "ip_count": 39,
+      "credential_events": 1301,
+      "cve_events": 0,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "citrixpot:honeypot-01",
+        "fortipot:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=1301",
         "multi_honeypot=4"
       ]
     },
@@ -756,12 +851,12 @@
     },
     {
       "asn": "AS4134",
-      "name": "CHINANET BACKBONE",
+      "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
       "country": "CN",
       "score": 62.04,
-      "event_count": 618,
-      "ip_count": 83,
-      "credential_events": 358,
+      "event_count": 621,
+      "ip_count": 85,
+      "credential_events": 359,
       "cve_events": 1,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -780,19 +875,19 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=358",
+        "credential_events=359",
         "cve_events=1",
         "multi_honeypot=13"
       ]
     },
     {
       "asn": "AS197769",
-      "name": "VPS Dedicated LLC",
-      "country": "SI",
-      "score": 61.76,
-      "event_count": 881,
-      "ip_count": 39,
-      "credential_events": 655,
+      "name": "VPSDEDICATED-AS VPS Dedicated LLC",
+      "country": "US",
+      "score": 61.86,
+      "event_count": 931,
+      "ip_count": 44,
+      "credential_events": 701,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -804,17 +899,17 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=655",
+        "credential_events=701",
         "multi_honeypot=6"
       ]
     },
     {
       "asn": "AS14618",
-      "name": "Amazon.com, Inc.",
+      "name": "AMAZON-AES - Amazon.com, Inc.",
       "country": "US",
       "score": 61.5,
-      "event_count": 10115,
-      "ip_count": 445,
+      "event_count": 10135,
+      "ip_count": 457,
       "credential_events": 3,
       "cve_events": 72,
       "honeypots": [
@@ -885,6 +980,50 @@
       ]
     },
     {
+      "asn": "AS18403",
+      "name": "FPT-VN - FPT Telecom Company",
+      "country": "VN",
+      "score": 60.88,
+      "event_count": 438,
+      "ip_count": 19,
+      "credential_events": 432,
+      "cve_events": 0,
+      "honeypots": [
+        "collector:threatapp-01",
+        "fortipot:honeypot-01",
+        "front:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=432",
+        "multi_honeypot=4"
+      ]
+    },
+    {
+      "asn": "AS701",
+      "name": "UUNET - Verizon Business",
+      "country": "US",
+      "score": 60.87,
+      "event_count": 437,
+      "ip_count": 13,
+      "credential_events": 427,
+      "cve_events": 0,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "collector:threatapp-01",
+        "fortipot:honeypot-01",
+        "front:honeypot-01",
+        "phppot:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=427",
+        "multi_honeypot=6"
+      ]
+    },
+    {
       "asn": "AS12479",
       "name": "Orange Espagne SA",
       "country": "ES",
@@ -904,27 +1043,6 @@
       "reasons": [
         "credential_events=402",
         "multi_honeypot=5"
-      ]
-    },
-    {
-      "asn": "AS3462",
-      "name": "Data Communication Business Group",
-      "country": "TW",
-      "score": 60.71,
-      "event_count": 354,
-      "ip_count": 30,
-      "credential_events": 350,
-      "cve_events": 0,
-      "honeypots": [
-        "bigippot:honeypot-01",
-        "citrixpot:honeypot-01",
-        "fortipot:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=350",
-        "multi_honeypot=4"
       ]
     },
     {
@@ -1049,27 +1167,6 @@
       ]
     },
     {
-      "asn": "AS18403",
-      "name": "FPT Telecom Company",
-      "country": "VN",
-      "score": 60.38,
-      "event_count": 188,
-      "ip_count": 12,
-      "credential_events": 182,
-      "cve_events": 0,
-      "honeypots": [
-        "collector:threatapp-01",
-        "fortipot:honeypot-01",
-        "front:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=182",
-        "multi_honeypot=4"
-      ]
-    },
-    {
       "asn": "AS3352",
       "name": "TELEFONICA DE ESPANA S.A.U.",
       "country": "ES",
@@ -1092,12 +1189,12 @@
     },
     {
       "asn": "AS4811",
-      "name": "China Telecom (Group)",
+      "name": "CHINANET-SHANGHAI-MAN - China Telecom (Group)",
       "country": "CN",
       "score": 60.3,
-      "event_count": 150,
-      "ip_count": 16,
-      "credential_events": 147,
+      "event_count": 152,
+      "ip_count": 17,
+      "credential_events": 149,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -1107,7 +1204,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=147",
+        "credential_events=149",
         "multi_honeypot=4"
       ]
     },
@@ -1129,91 +1226,6 @@
       "ai_threat_level": null,
       "reasons": [
         "credential_events=142",
-        "multi_honeypot=4"
-      ]
-    },
-    {
-      "asn": "AS4837",
-      "name": "CHINA UNICOM China169 Backbone",
-      "country": "CN",
-      "score": 60.27,
-      "event_count": 135,
-      "ip_count": 48,
-      "credential_events": 86,
-      "cve_events": 0,
-      "honeypots": [
-        "bigippot:honeypot-01",
-        "centrestackpot:honeypot-01",
-        "citrixpot:honeypot-01",
-        "collector:threatapp-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=86",
-        "multi_honeypot=5"
-      ]
-    },
-    {
-      "asn": "AS24560",
-      "name": "Bharti Airtel Ltd., Telemedia Services",
-      "country": "IN",
-      "score": 60.26,
-      "event_count": 131,
-      "ip_count": 29,
-      "credential_events": 127,
-      "cve_events": 0,
-      "honeypots": [
-        "collector:threatapp-01",
-        "fortipot:honeypot-01",
-        "front:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=127",
-        "multi_honeypot=4"
-      ]
-    },
-    {
-      "asn": "AS45899",
-      "name": "VNPT Corp",
-      "country": "VN",
-      "score": 60.25,
-      "event_count": 123,
-      "ip_count": 15,
-      "credential_events": 118,
-      "cve_events": 0,
-      "honeypots": [
-        "collector:threatapp-01",
-        "fortipot:honeypot-01",
-        "front:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=118",
-        "multi_honeypot=4"
-      ]
-    },
-    {
-      "asn": "AS7018",
-      "name": "AT&T Enterprises, LLC",
-      "country": "US",
-      "score": 60.2,
-      "event_count": 99,
-      "ip_count": 18,
-      "credential_events": 86,
-      "cve_events": 0,
-      "honeypots": [
-        "bigippot:honeypot-01",
-        "collector:threatapp-01",
-        "fortipot:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=86",
         "multi_honeypot=4"
       ]
     }
