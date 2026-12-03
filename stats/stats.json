@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T11:05:20.110081Z",
+  "generated_at": "2026-12-03T12:03:40.520419Z",
   "period_days": 90,
-  "total_events": 2238888,
-  "unique_ips": 190633,
+  "total_events": 2239901,
+  "unique_ips": 190647,
   "honeypots": [
     "bigippot:honeypot-01",
     "centrestackpot:honeypot-01",
@@ -22,17 +22,17 @@
   "totals_by_source": {
     "moveitpot:honeypot-01": 2041,
     "front:honeypot-01": 85186,
-    "sshppot:honeypot-01": 186788,
+    "sshppot:honeypot-01": 186789,
     "bigippot:honeypot-01": 77743,
-    "fortipot:honeypot-01": 371213,
-    "sharepointpot:honeypot-01": 2334,
-    "centrestackpot:honeypot-01": 21417,
-    "collector:threatapp-01": 1041496,
-    "ivantipot:honeypot-01": 13063,
+    "fortipot:honeypot-01": 371226,
+    "sharepointpot:honeypot-01": 2342,
+    "centrestackpot:honeypot-01": 21466,
+    "collector:threatapp-01": 1042372,
+    "ivantipot:honeypot-01": 13065,
     "panospot:honeypot-01": 382611,
     "citrixpot:honeypot-01": 41993,
     "phppot:honeypot-01": 1571,
-    "nodepot:honeypot-01": 9282,
+    "nodepot:honeypot-01": 9291,
     "owapot:honeypot-01": 2148
   },
   "events_per_day": {
@@ -1134,24 +1134,24 @@
     "2026-12-03": {
       "moveitpot:honeypot-01": 20,
       "panospot:honeypot-01": 32,
-      "collector:threatapp-01": 5203,
+      "collector:threatapp-01": 6060,
       "phppot:honeypot-01": 22,
-      "sshppot:honeypot-01": 8,
-      "sharepointpot:honeypot-01": 174,
-      "ivantipot:honeypot-01": 107,
-      "nodepot:honeypot-01": 18,
-      "fortipot:honeypot-01": 29,
+      "sshppot:honeypot-01": 9,
+      "sharepointpot:honeypot-01": 182,
+      "ivantipot:honeypot-01": 109,
+      "nodepot:honeypot-01": 27,
+      "fortipot:honeypot-01": 42,
       "citrixpot:honeypot-01": 30,
-      "centrestackpot:honeypot-01": 84,
+      "centrestackpot:honeypot-01": 133,
       "owapot:honeypot-01": 4,
-      "total": 5731
+      "total": 6670
     }
   },
   "top_credentials": [
     {
       "username": "support",
       "password": "support",
-      "count": 1592
+      "count": 1593
     },
     {
       "username": "root",
@@ -1410,7 +1410,7 @@
     },
     {
       "username": "support",
-      "count": 1592
+      "count": 1593
     },
     {
       "username": "user",
@@ -1480,7 +1480,7 @@
     },
     {
       "password": "support",
-      "count": 1592
+      "count": 1593
     },
     {
       "password": "admin",
@@ -1557,11 +1557,11 @@
   ],
   "brute_force": {
     "summary": {
-      "attempt_count": 801799,
+      "attempt_count": 801800,
       "unique_ips": 7996,
       "unique_pairs": 216699,
       "success_count": 1872,
-      "failure_count": 99387,
+      "failure_count": 99388,
       "unknown_outcome_count": 700540
     },
     "top_source_ips": [
@@ -2860,7 +2860,7 @@
       {
         "username": "support",
         "password": "support",
-        "count": 1592,
+        "count": 1593,
         "sources": [
           "fortipot:honeypot-01",
           "panospot:honeypot-01",
@@ -3363,7 +3363,7 @@
   "top_user_agents": [
     {
       "user_agent": "workroom-data-collector/1",
-      "count": 1041496
+      "count": 1042432
     },
     {
       "user_agent": "Mozilla/5.0",
@@ -3375,7 +3375,7 @@
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-      "count": 24130
+      "count": 24132
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -3383,14 +3383,14 @@
     }
   ],
   "method_counts": {
-    "OTHER": 1044221,
-    "POST": 746356,
-    "GET": 241433,
-    "SSH": 186787,
-    "CONNECT": 1275,
+    "OTHER": 1045160,
+    "POST": 746357,
+    "GET": 241487,
+    "SSH": 186788,
+    "CONNECT": 1276,
     "HEAD": 621,
     "OPTIONS": 523,
-    "PRI": 491,
+    "PRI": 492,
     "PROPFIND": 153,
     "PUT": 77,
     "DELETE": 23,
@@ -3400,12 +3400,12 @@
     {
       "path": "/remote/logincheck",
       "source": "fortipot:honeypot-01",
-      "count": 269737
+      "count": 269738
     },
     {
       "path": "/",
       "source": "sshppot:honeypot-01",
-      "count": 185384
+      "count": 185385
     },
     {
       "path": "/global-protect/login.esp",
@@ -3435,12 +3435,12 @@
     {
       "path": "/",
       "source": "fortipot:honeypot-01",
-      "count": 8781
+      "count": 8783
     },
     {
       "path": "/",
       "source": "centrestackpot:honeypot-01",
-      "count": 6115
+      "count": 6140
     },
     {
       "path": "/remote/login",
@@ -3490,12 +3490,12 @@
     {
       "path": "/",
       "source": "nodepot:honeypot-01",
-      "count": 1600
+      "count": 1603
     },
     {
       "path": "/portal/loginpage.aspx",
       "source": "centrestackpot:honeypot-01",
-      "count": 1469
+      "count": 1472
     }
   ],
   "cve_attempts": [
@@ -3725,7 +3725,7 @@
     },
     {
       "cve": "CVE-2025-68686",
-      "count": 171,
+      "count": 173,
       "sources": [
         "fortipot:honeypot-01"
       ],
@@ -4177,7 +4177,7 @@
     }
   ],
   "cve_severity_counts": {
-    "Critical": 7098,
+    "Critical": 7100,
     "High": 6643
   },
   "top_asns": [
@@ -4249,7 +4249,7 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "ip_count": 971,
-      "event_count": 23844
+      "event_count": 23846
     },
     {
       "asn": "AS135388",
@@ -4276,8 +4276,8 @@
       "asn": "AS45102",
       "name": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
       "country": "CN",
-      "ip_count": 348,
-      "event_count": 15962
+      "ip_count": 349,
+      "event_count": 15965
     },
     {
       "asn": "AS218721",
@@ -4328,7 +4328,7 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 23844,
+      "event_count": 23846,
       "credential_events": 128,
       "cve_events": 89
     },
@@ -4337,7 +4337,7 @@
       "name": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
       "country": "CN",
       "score": 100.0,
-      "event_count": 15962,
+      "event_count": 15965,
       "credential_events": 13523,
       "cve_events": 114
     },
@@ -4346,7 +4346,7 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 98.61,
-      "event_count": 4303,
+      "event_count": 4306,
       "credential_events": 1910,
       "cve_events": 137
     },
@@ -4373,7 +4373,7 @@
       "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
       "country": "CN",
       "score": 91.73,
-      "event_count": 864,
+      "event_count": 865,
       "credential_events": 287,
       "cve_events": 49
     },
@@ -4391,7 +4391,7 @@
       "name": "CONTABO Contabo GmbH",
       "country": "DE",
       "score": 91.33,
-      "event_count": 665,
+      "event_count": 666,
       "credential_events": 162,
       "cve_events": 90
     },
@@ -4399,8 +4399,8 @@
       "asn": "AS24757",
       "name": "Ethio Telecom - Ethio Telecom",
       "country": "ET",
-      "score": 90.65,
-      "event_count": 326,
+      "score": 90.67,
+      "event_count": 334,
       "credential_events": 131,
       "cve_events": 84
     },
@@ -4454,7 +4454,7 @@
       "name": "HKTIMS-AP - HKT Limited",
       "country": "HK",
       "score": 77.52,
-      "event_count": 110,
+      "event_count": 112,
       "credential_events": 57,
       "cve_events": 36
     },
@@ -4505,71 +4505,71 @@
     }
   ],
   "events_by_country": {
-    "US": 338289,
+    "US": 338374,
     "NL": 255571,
-    "GB": 146539,
-    "HK": 99310,
+    "GB": 146551,
+    "HK": 104135,
     "MD": 46633,
     "IQ": 45753,
-    "DE": 42834,
-    "CN": 34714,
+    "DE": 42835,
+    "CN": 34936,
     "RO": 16532,
-    "CA": 14614,
-    "MY": 14018,
-    "TR": 9539,
-    "FR": 8750,
+    "CA": 14620,
+    "MY": 14039,
+    "TR": 9546,
+    "FR": 8752,
     "SG": 6842,
     "BG": 6809,
-    "RU": 5817,
-    "PL": 5398,
-    "SC": 5285,
-    "IN": 4242,
-    "ID": 3432,
+    "RU": 5826,
+    "SC": 5287,
+    "IN": 4284,
+    "ID": 3438,
     "JP": 2929,
-    "KR": 2777,
-    "AU": 2021,
-    "BD": 1818,
-    "TW": 1717,
-    "VN": 1575,
-    "IT": 1136,
-    "ES": 983,
-    "SE": 915,
+    "KR": 2779,
+    "AU": 2023,
+    "BD": 1820,
+    "TW": 1719,
+    "VN": 1579,
+    "IT": 1137,
+    "ES": 984,
+    "SE": 920,
     "DK": 888,
-    "BR": 814,
-    "TH": 705,
-    "GE": 689,
-    "PK": 606,
-    "IR": 470,
+    "BR": 827,
+    "GE": 729,
+    "TH": 715,
+    "PL": 647,
+    "PK": 611,
+    "IR": 486,
     "CH": 421,
     "FI": 413,
     "PT": 379,
-    "PH": 360,
-    "ET": 326,
-    "MX": 299,
-    "MA": 290,
+    "PH": 365,
+    "ET": 334,
+    "MX": 301,
+    "MA": 299,
     "MU": 285,
     "KZ": 280,
-    "ZA": 267,
+    "ZA": 270,
     "BE": 255,
     "AR": 253,
     "NO": 217,
     "VG": 187,
     "LT": 177,
     "NG": 176,
+    "AT": 173,
+    "UA": 172,
     "SA": 165,
-    "UA": 164,
-    "AT": 162,
     "CZ": 142,
     "KE": 139,
     "MN": 129,
     "UZ": 114,
     "CM": 107,
     "MO": 102,
+    "AE": 99,
     "JO": 93,
+    "AL": 89,
     "CL": 89,
-    "AE": 88,
     "EG": 88,
-    "AL": 85,
     "KH": 82,
     "PA": 75,
     "KN": 74,
@@ -4577,25 +4577,25 @@
     "PE": 58,
     "GT": 50,
     "SK": 50,
+    "LV": 45,
     "TL": 40,
     "TZ": 40,
     "VE": 39,
     "BO": 37,
     "IS": 37,
+    "DZ": 35,
     "EC": 35,
     "IE": 35,
     "KW": 35,
     "LK": 35,
+    "BY": 34,
     "HU": 34,
-    "BY": 33,
-    "DZ": 31,
     "EU": 31,
-    "LV": 27,
     "AM": 24,
     "HR": 22,
     "GH": 21,
     "EE": 20,
-    "DO": 14,
+    "DO": 15,
     "IL": 14,
     "RW": 14,
     "NP": 10,
