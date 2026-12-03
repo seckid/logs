@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:03:09.101281Z",
+  "generated_at": "2026-12-03T14:05:36.436712Z",
   "period_days": 90,
   "asns": [
     {
@@ -7,8 +7,8 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 23846,
-      "ip_count": 971,
+      "event_count": 23849,
+      "ip_count": 972,
       "credential_events": 128,
       "cve_events": 89,
       "honeypots": [
@@ -71,9 +71,9 @@
       "asn": "AS14061",
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
-      "score": 98.61,
-      "event_count": 4306,
-      "ip_count": 559,
+      "score": 98.62,
+      "event_count": 4308,
+      "ip_count": 560,
       "credential_events": 1910,
       "cve_events": 137,
       "honeypots": [
@@ -161,9 +161,9 @@
       "asn": "AS132203",
       "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
       "country": "CN",
-      "score": 91.73,
-      "event_count": 865,
-      "ip_count": 184,
+      "score": 91.74,
+      "event_count": 869,
+      "ip_count": 185,
       "credential_events": 287,
       "cve_events": 49,
       "honeypots": [
@@ -208,8 +208,8 @@
       "asn": "AS51167",
       "name": "CONTABO Contabo GmbH",
       "country": "DE",
-      "score": 91.33,
-      "event_count": 667,
+      "score": 91.34,
+      "event_count": 668,
       "ip_count": 135,
       "credential_events": 162,
       "cve_events": 90,
@@ -230,8 +230,8 @@
       "asn": "AS24757",
       "name": "Ethio Telecom - Ethio Telecom",
       "country": "ET",
-      "score": 90.68,
-      "event_count": 341,
+      "score": 90.69,
+      "event_count": 345,
       "ip_count": 10,
       "credential_events": 131,
       "cve_events": 84,
@@ -492,6 +492,29 @@
       ]
     },
     {
+      "asn": "AS4837",
+      "name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
+      "country": "CN",
+      "score": 71.31,
+      "event_count": 4053,
+      "ip_count": 291,
+      "credential_events": 86,
+      "cve_events": 4,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "citrixpot:honeypot-01",
+        "collector:threatapp-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=86",
+        "cve_events=4",
+        "multi_honeypot=5"
+      ]
+    },
+    {
       "asn": "AS16276",
       "name": "OVH OVH SAS",
       "country": "FR",
@@ -517,29 +540,6 @@
         "cve_events=2",
         "multi_honeypot=9",
         "research_or_cloud_with_hostile_density"
-      ]
-    },
-    {
-      "asn": "AS4837",
-      "name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
-      "country": "CN",
-      "score": 70.99,
-      "event_count": 3896,
-      "ip_count": 288,
-      "credential_events": 86,
-      "cve_events": 4,
-      "honeypots": [
-        "bigippot:honeypot-01",
-        "centrestackpot:honeypot-01",
-        "citrixpot:honeypot-01",
-        "collector:threatapp-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=86",
-        "cve_events=4",
-        "multi_honeypot=5"
       ]
     },
     {
@@ -702,7 +702,7 @@
       "name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
       "country": "CN",
       "score": 70.0,
-      "event_count": 9826,
+      "event_count": 9829,
       "ip_count": 154,
       "credential_events": 9499,
       "cve_events": 0,
@@ -748,8 +748,8 @@
       "asn": "AS197170",
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
-      "score": 69.43,
-      "event_count": 4717,
+      "score": 69.44,
+      "event_count": 4718,
       "ip_count": 45,
       "credential_events": 2033,
       "cve_events": 0,
@@ -795,6 +795,30 @@
       ]
     },
     {
+      "asn": "AS45090",
+      "name": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "score": 65.78,
+      "event_count": 391,
+      "ip_count": 142,
+      "credential_events": 30,
+      "cve_events": 68,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "collector:threatapp-01",
+        "front:honeypot-01",
+        "sharepointpot:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=30",
+        "cve_events=68",
+        "multi_honeypot=6"
+      ]
+    },
+    {
       "asn": "AS200373",
       "name": "Drei-K-Tech-GmbH 3xK Tech GmbH",
       "country": "DE",
@@ -813,30 +837,6 @@
       "reasons": [
         "credential_events=771",
         "multi_honeypot=4"
-      ]
-    },
-    {
-      "asn": "AS45090",
-      "name": "TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited",
-      "country": "CN",
-      "score": 65.77,
-      "event_count": 387,
-      "ip_count": 142,
-      "credential_events": 30,
-      "cve_events": 68,
-      "honeypots": [
-        "bigippot:honeypot-01",
-        "centrestackpot:honeypot-01",
-        "collector:threatapp-01",
-        "front:honeypot-01",
-        "sharepointpot:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=30",
-        "cve_events=68",
-        "multi_honeypot=6"
       ]
     },
     {
@@ -903,10 +903,10 @@
       "asn": "AS4766",
       "name": "KIXS-AS-KR-KR - Korea Telecom",
       "country": "KR",
-      "score": 63.93,
-      "event_count": 1965,
-      "ip_count": 415,
-      "credential_events": 1885,
+      "score": 63.94,
+      "event_count": 1968,
+      "ip_count": 417,
+      "credential_events": 1887,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -919,7 +919,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=1885",
+        "credential_events=1887",
         "multi_honeypot=7"
       ]
     },
@@ -970,9 +970,9 @@
       "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
       "country": "CN",
       "score": 62.6,
-      "event_count": 899,
-      "ip_count": 109,
-      "credential_events": 361,
+      "event_count": 902,
+      "ip_count": 111,
+      "credential_events": 362,
       "cve_events": 1,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -991,7 +991,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=361",
+        "credential_events=362",
         "cve_events=1",
         "multi_honeypot=13"
       ]
@@ -1021,8 +1021,8 @@
       "asn": "AS197769",
       "name": "VPSDEDICATED-AS VPS Dedicated LLC",
       "country": "US",
-      "score": 61.88,
-      "event_count": 940,
+      "score": 61.89,
+      "event_count": 943,
       "ip_count": 45,
       "credential_events": 701,
       "cve_events": 0,
