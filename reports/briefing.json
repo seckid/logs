@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T16:10:46.567660Z",
+  "generated_at": "2026-12-07T17:09:34.899915Z",
   "period_days": 7,
-  "requests": 676499,
+  "requests": 684001,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 676499 honeypot events.",
+    "The last 7 days recorded 684001 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
     "ASNs with the strongest credential or CVE density: AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC, AS45102 ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., AS14061 DIGITALOCEAN-ASN - DigitalOcean, LLC."
   ],
   "actions": [
-    "Review AS396982 (GOOGLE-CLOUD-PLATFORM - Google LLC): 27127 events, 130 credential, 100 CVE.",
+    "Review AS396982 (GOOGLE-CLOUD-PLATFORM - Google LLC): 27144 events, 130 credential, 100 CVE.",
     "CVE-2026-104935 is the highest volume (2871 matches) on ivantipot:honeypot-01."
   ],
   "cves": [
@@ -56,7 +56,7 @@
     },
     {
       "cve": "CVE-2026-88771",
-      "count": 959,
+      "count": 960,
       "severity": "Critical",
       "sources": [
         "citrixpot:honeypot-01"
@@ -88,7 +88,7 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 27127,
+      "event_count": 27144,
       "credential_events": 130,
       "cve_events": 100
     },
@@ -97,8 +97,8 @@
       "name": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
       "country": "CN",
       "score": 100.0,
-      "event_count": 16585,
-      "credential_events": 13923,
+      "event_count": 16589,
+      "credential_events": 13925,
       "cve_events": 115
     },
     {
@@ -106,7 +106,7 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 5871,
+      "event_count": 5873,
       "credential_events": 1910,
       "cve_events": 137
     },
@@ -114,18 +114,18 @@
       "asn": "AS24940",
       "name": "HETZNER-AS Hetzner Online GmbH",
       "country": "DE",
-      "score": 98.28,
-      "event_count": 4141,
-      "credential_events": 178,
+      "score": 98.29,
+      "event_count": 4146,
+      "credential_events": 179,
       "cve_events": 43
     },
     {
       "asn": "AS51167",
       "name": "CONTABO Contabo GmbH",
       "country": "DE",
-      "score": 97.77,
-      "event_count": 3885,
-      "credential_events": 3210,
+      "score": 97.81,
+      "event_count": 3907,
+      "credential_events": 3232,
       "cve_events": 90
     },
     {
@@ -133,9 +133,18 @@
       "name": "ORACLE-BMC-31898 - Oracle Corporation",
       "country": "US",
       "score": 95.91,
-      "event_count": 2953,
+      "event_count": 2954,
       "credential_events": 575,
       "cve_events": 84
+    },
+    {
+      "asn": "AS132203",
+      "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
+      "country": "CN",
+      "score": 93.72,
+      "event_count": 1860,
+      "credential_events": 811,
+      "cve_events": 49
     },
     {
       "asn": "AS135377",
@@ -145,17 +154,8 @@
       "event_count": 1860,
       "credential_events": 342,
       "cve_events": 181
-    },
-    {
-      "asn": "AS132203",
-      "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
-      "country": "CN",
-      "score": 93.7,
-      "event_count": 1850,
-      "credential_events": 803,
-      "cve_events": 49
     }
   ],
   "narrative": "",
-  "facts_hash": "696ed7c5a0c3e378"
+  "facts_hash": "264c9707b739eef2"
 }
