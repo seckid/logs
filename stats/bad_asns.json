@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:04:21.451568Z",
+  "generated_at": "2026-12-08T10:04:22.553889Z",
   "period_days": 90,
   "asns": [
     {
@@ -7,10 +7,10 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 27790,
-      "ip_count": 1199,
+      "event_count": 27801,
+      "ip_count": 1201,
       "credential_events": 130,
-      "cve_events": 105,
+      "cve_events": 107,
       "honeypots": [
         "bigippot:honeypot-01",
         "centrestackpot:honeypot-01",
@@ -31,9 +31,36 @@
       "ai_threat_level": null,
       "reasons": [
         "credential_events=130",
-        "cve_events=105",
+        "cve_events=107",
         "multi_honeypot=15",
         "research_or_cloud_with_hostile_density"
+      ]
+    },
+    {
+      "asn": "AS197170",
+      "name": "TECHTIES-AS TechTies Inc.",
+      "country": "SC",
+      "score": 100.0,
+      "event_count": 24365,
+      "ip_count": 53,
+      "credential_events": 12177,
+      "cve_events": 45,
+      "honeypots": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "citrixpot:honeypot-01",
+        "collector:threatapp-01",
+        "front:honeypot-01",
+        "nodepot:honeypot-01",
+        "panospot:honeypot-01",
+        "sharepointpot:honeypot-01",
+        "sshppot:honeypot-01"
+      ],
+      "ai_threat_level": null,
+      "reasons": [
+        "credential_events=12177",
+        "cve_events=45",
+        "multi_honeypot=9"
       ]
     },
     {
@@ -41,9 +68,9 @@
       "name": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
       "country": "CN",
       "score": 100.0,
-      "event_count": 16710,
+      "event_count": 16716,
       "ip_count": 452,
-      "credential_events": 13996,
+      "credential_events": 13999,
       "cve_events": 115,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -64,7 +91,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=13996",
+        "credential_events=13999",
         "cve_events=115",
         "multi_honeypot=15"
       ]
@@ -74,8 +101,8 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 6492,
-      "ip_count": 764,
+      "event_count": 6504,
+      "ip_count": 766,
       "credential_events": 1911,
       "cve_events": 137,
       "honeypots": [
@@ -107,10 +134,10 @@
       "asn": "AS24940",
       "name": "HETZNER-AS Hetzner Online GmbH",
       "country": "DE",
-      "score": 98.83,
-      "event_count": 4417,
-      "ip_count": 592,
-      "credential_events": 188,
+      "score": 98.85,
+      "event_count": 4424,
+      "ip_count": 594,
+      "credential_events": 189,
       "cve_events": 43,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -130,7 +157,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=188",
+        "credential_events=189",
         "cve_events=43",
         "multi_honeypot=14",
         "research_or_cloud_with_hostile_density"
@@ -140,10 +167,10 @@
       "asn": "AS51167",
       "name": "CONTABO Contabo GmbH",
       "country": "DE",
-      "score": 98.71,
-      "event_count": 4356,
+      "score": 98.82,
+      "event_count": 4408,
       "ip_count": 199,
-      "credential_events": 3661,
+      "credential_events": 3713,
       "cve_events": 90,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -155,7 +182,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=3661",
+        "credential_events=3713",
         "cve_events=90",
         "multi_honeypot=6"
       ]
@@ -165,7 +192,7 @@
       "name": "ORACLE-BMC-31898 - Oracle Corporation",
       "country": "US",
       "score": 96.14,
-      "event_count": 3068,
+      "event_count": 3071,
       "ip_count": 416,
       "credential_events": 575,
       "cve_events": 84,
@@ -190,10 +217,10 @@
       "asn": "AS132203",
       "name": "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
       "country": "CN",
-      "score": 94.06,
-      "event_count": 2030,
-      "ip_count": 355,
-      "credential_events": 894,
+      "score": 94.08,
+      "event_count": 2039,
+      "ip_count": 356,
+      "credential_events": 900,
       "cve_events": 49,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -206,7 +233,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=894",
+        "credential_events=900",
         "cve_events=49",
         "multi_honeypot=7"
       ]
@@ -244,40 +271,13 @@
       ]
     },
     {
-      "asn": "AS197170",
-      "name": "TECHTIES-AS TechTies Inc.",
-      "country": "SC",
-      "score": 93.2,
-      "event_count": 23963,
-      "ip_count": 53,
-      "credential_events": 12163,
-      "cve_events": 29,
-      "honeypots": [
-        "bigippot:honeypot-01",
-        "centrestackpot:honeypot-01",
-        "citrixpot:honeypot-01",
-        "collector:threatapp-01",
-        "front:honeypot-01",
-        "nodepot:honeypot-01",
-        "panospot:honeypot-01",
-        "sharepointpot:honeypot-01",
-        "sshppot:honeypot-01"
-      ],
-      "ai_threat_level": null,
-      "reasons": [
-        "credential_events=12163",
-        "cve_events=29",
-        "multi_honeypot=9"
-      ]
-    },
-    {
       "asn": "AS22773",
       "name": "ASN-CXA-ALL-CCI-22773-RDC - Cox Communications Inc.",
       "country": "US",
-      "score": 92.87,
-      "event_count": 1433,
+      "score": 92.89,
+      "event_count": 1445,
       "ip_count": 31,
-      "credential_events": 1373,
+      "credential_events": 1385,
       "cve_events": 42,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -289,7 +289,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=1373",
+        "credential_events=1385",
         "cve_events=42",
         "multi_honeypot=6"
       ]
@@ -299,9 +299,9 @@
       "name": "Zenlayer DIGITAL NETWORK S.R.L.",
       "country": "MD",
       "score": 91.6,
-      "event_count": 46608,
+      "event_count": 46609,
       "ip_count": 6,
-      "credential_events": 46307,
+      "credential_events": 46308,
       "cve_events": 27,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -315,7 +315,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=46307",
+        "credential_events=46308",
         "cve_events=27",
         "multi_honeypot=8"
       ]
@@ -325,9 +325,9 @@
       "name": "Ethio Telecom - Ethio Telecom",
       "country": "ET",
       "score": 91.55,
-      "event_count": 774,
+      "event_count": 776,
       "ip_count": 31,
-      "credential_events": 168,
+      "credential_events": 169,
       "cve_events": 84,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -339,7 +339,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=168",
+        "credential_events=169",
         "cve_events=84",
         "multi_honeypot=6"
       ]
@@ -348,10 +348,10 @@
       "asn": "AS63023",
       "name": "AS-GLOBALTELEHOST - GTHost",
       "country": "US",
-      "score": 90.88,
-      "event_count": 439,
+      "score": 90.89,
+      "event_count": 444,
       "ip_count": 12,
-      "credential_events": 374,
+      "credential_events": 379,
       "cve_events": 42,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -361,7 +361,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=374",
+        "credential_events=379",
         "cve_events=42",
         "multi_honeypot=4"
       ]
@@ -371,8 +371,8 @@
       "name": "GCS-AS GLOBAL CONNECTIVITY SOLUTIONS LLP",
       "country": "GB",
       "score": 90.35,
-      "event_count": 173,
-      "ip_count": 17,
+      "event_count": 174,
+      "ip_count": 18,
       "credential_events": 92,
       "cve_events": 42,
       "honeypots": [
@@ -393,10 +393,10 @@
       "asn": "AS4760",
       "name": "HKTIMS-AP - HKT Limited",
       "country": "HK",
-      "score": 89.76,
-      "event_count": 482,
+      "score": 89.8,
+      "event_count": 499,
       "ip_count": 35,
-      "credential_events": 420,
+      "credential_events": 437,
       "cve_events": 36,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -409,7 +409,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=420",
+        "credential_events=437",
         "cve_events=36",
         "multi_honeypot=7"
       ]
@@ -537,7 +537,7 @@
       "name": "AS-COLOCROSSING - HostPapa",
       "country": "US",
       "score": 80.23,
-      "event_count": 866,
+      "event_count": 867,
       "ip_count": 273,
       "credential_events": 57,
       "cve_events": 44,
@@ -564,9 +564,9 @@
       "name": "CHINA169-Backbone - CHINA UNICOM China169 Backbone",
       "country": "CN",
       "score": 73.2,
-      "event_count": 13414,
-      "ip_count": 741,
-      "credential_events": 610,
+      "event_count": 13478,
+      "ip_count": 745,
+      "credential_events": 660,
       "cve_events": 4,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -574,14 +574,15 @@
         "citrixpot:honeypot-01",
         "collector:threatapp-01",
         "fortipot:honeypot-01",
+        "front:honeypot-01",
         "panospot:honeypot-01",
         "sshppot:honeypot-01"
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=610",
+        "credential_events=660",
         "cve_events=4",
-        "multi_honeypot=7"
+        "multi_honeypot=8"
       ]
     },
     {
@@ -665,7 +666,7 @@
       "name": "DMZHOST TECHOFF SRV LIMITED",
       "country": "GB",
       "score": 70.8,
-      "event_count": 24812,
+      "event_count": 24813,
       "ip_count": 43,
       "credential_events": 13593,
       "cve_events": 1,
@@ -694,9 +695,9 @@
       "name": "WEBNX - WebNX, Inc.",
       "country": "US",
       "score": 70.8,
-      "event_count": 20595,
+      "event_count": 20603,
       "ip_count": 12,
-      "credential_events": 11205,
+      "credential_events": 11209,
       "cve_events": 1,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -708,7 +709,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=11205",
+        "credential_events=11209",
         "cve_events=1",
         "multi_honeypot=6"
       ]
@@ -718,9 +719,9 @@
       "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
       "country": "CN",
       "score": 70.8,
-      "event_count": 6121,
-      "ip_count": 235,
-      "credential_events": 4991,
+      "event_count": 6443,
+      "ip_count": 236,
+      "credential_events": 5313,
       "cve_events": 1,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -740,7 +741,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=4991",
+        "credential_events=5313",
         "cve_events=1",
         "multi_honeypot=14"
       ]
@@ -775,9 +776,9 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 70.0,
-      "event_count": 253788,
-      "ip_count": 63,
-      "credential_events": 143495,
+      "event_count": 253970,
+      "ip_count": 64,
+      "credential_events": 143588,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -791,7 +792,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=143495",
+        "credential_events=143588",
         "multi_honeypot=8"
       ]
     },
@@ -800,9 +801,9 @@
       "name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
       "country": "HK",
       "score": 70.0,
-      "event_count": 67661,
+      "event_count": 67721,
       "ip_count": 15,
-      "credential_events": 37894,
+      "credential_events": 37928,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -815,7 +816,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=37894",
+        "credential_events=37928",
         "multi_honeypot=7"
       ]
     },
@@ -824,9 +825,9 @@
       "name": "KIXS-AS-KR-KR - Korea Telecom",
       "country": "KR",
       "score": 70.0,
-      "event_count": 22389,
+      "event_count": 22653,
       "ip_count": 548,
-      "credential_events": 21187,
+      "credential_events": 21451,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -841,7 +842,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=21187",
+        "credential_events=21451",
         "multi_honeypot=9"
       ]
     },
@@ -850,9 +851,9 @@
       "name": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation",
       "country": "US",
       "score": 70.0,
-      "event_count": 15890,
+      "event_count": 15944,
       "ip_count": 827,
-      "credential_events": 2775,
+      "credential_events": 2815,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -872,7 +873,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=2775",
+        "credential_events=2815",
         "multi_honeypot=14",
         "research_or_cloud_with_hostile_density"
       ]
@@ -882,9 +883,9 @@
       "name": "HINET - Data Communication Business Group",
       "country": "TW",
       "score": 70.0,
-      "event_count": 14827,
+      "event_count": 15007,
       "ip_count": 103,
-      "credential_events": 14679,
+      "credential_events": 14859,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -896,7 +897,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=14679",
+        "credential_events=14859",
         "multi_honeypot=6"
       ]
     },
@@ -905,7 +906,7 @@
       "name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
       "country": "CN",
       "score": 70.0,
-      "event_count": 11041,
+      "event_count": 11043,
       "ip_count": 258,
       "credential_events": 9511,
       "cve_events": 0,
@@ -933,9 +934,9 @@
       "name": "TTNet Turk Telekomunikasyon Anonim Sirketi",
       "country": "TR",
       "score": 70.0,
-      "event_count": 8650,
+      "event_count": 8651,
       "ip_count": 16,
-      "credential_events": 8608,
+      "credential_events": 8609,
       "cve_events": 0,
       "honeypots": [
         "collector:threatapp-01",
@@ -947,7 +948,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=8608",
+        "credential_events=8609",
         "multi_honeypot=6"
       ]
     },
@@ -956,9 +957,9 @@
       "name": "AS3215 Orange S.A.",
       "country": "FR",
       "score": 70.0,
-      "event_count": 6120,
+      "event_count": 6199,
       "ip_count": 48,
-      "credential_events": 6092,
+      "credential_events": 6171,
       "cve_events": 0,
       "honeypots": [
         "citrixpot:honeypot-01",
@@ -970,7 +971,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=6092",
+        "credential_events=6171",
         "multi_honeypot=6"
       ]
     },
@@ -979,9 +980,9 @@
       "name": "VODANET Vodafone GmbH",
       "country": "DE",
       "score": 70.0,
-      "event_count": 5735,
-      "ip_count": 130,
-      "credential_events": 5731,
+      "event_count": 5809,
+      "ip_count": 131,
+      "credential_events": 5805,
       "cve_events": 0,
       "honeypots": [
         "collector:threatapp-01",
@@ -991,7 +992,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=5731",
+        "credential_events=5805",
         "multi_honeypot=4"
       ]
     },
@@ -1048,10 +1049,10 @@
       "asn": "AS12322",
       "name": "PROXAD Free SAS",
       "country": "FR",
-      "score": 68.92,
-      "event_count": 4059,
+      "score": 68.98,
+      "event_count": 4092,
       "ip_count": 39,
-      "credential_events": 4038,
+      "credential_events": 4071,
       "cve_events": 1,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -1065,7 +1066,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=4038",
+        "credential_events=4071",
         "cve_events=1",
         "multi_honeypot=8"
       ]
@@ -1075,9 +1076,9 @@
       "name": "LimitedNetwork-AS Limited Network LTD",
       "country": "GB",
       "score": 68.72,
-      "event_count": 3559,
+      "event_count": 3560,
       "ip_count": 27,
-      "credential_events": 2426,
+      "credential_events": 2427,
       "cve_events": 2,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -1091,7 +1092,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=2426",
+        "credential_events=2427",
         "cve_events=2",
         "multi_honeypot=8"
       ]
@@ -1100,10 +1101,10 @@
       "asn": "AS7922",
       "name": "COMCAST-7922 - Comcast Cable Communications, LLC",
       "country": "US",
-      "score": 67.91,
-      "event_count": 3954,
+      "score": 67.99,
+      "event_count": 3995,
       "ip_count": 41,
-      "credential_events": 3931,
+      "credential_events": 3972,
       "cve_events": 0,
       "honeypots": [
         "collector:threatapp-01",
@@ -1115,7 +1116,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=3931",
+        "credential_events=3972",
         "multi_honeypot=6"
       ]
     },
@@ -1123,10 +1124,10 @@
       "asn": "AS4788",
       "name": "TTSSB-MY - TM TECHNOLOGY SERVICES SDN. BHD.",
       "country": "MY",
-      "score": 67.53,
-      "event_count": 3767,
+      "score": 67.64,
+      "event_count": 3822,
       "ip_count": 37,
-      "credential_events": 3762,
+      "credential_events": 3817,
       "cve_events": 0,
       "honeypots": [
         "collector:threatapp-01",
@@ -1136,7 +1137,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=3762",
+        "credential_events=3817",
         "multi_honeypot=4"
       ]
     },
@@ -1144,10 +1145,10 @@
       "asn": "AS12479",
       "name": "UNI2-AS Orange Espagne SA",
       "country": "ES",
-      "score": 67.27,
-      "event_count": 3635,
+      "score": 67.36,
+      "event_count": 3682,
       "ip_count": 14,
-      "credential_events": 3631,
+      "credential_events": 3678,
       "cve_events": 0,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -1159,7 +1160,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=3631",
+        "credential_events=3678",
         "multi_honeypot=6"
       ]
     },
@@ -1167,10 +1168,10 @@
       "asn": "AS24400",
       "name": "CMNET-V4shanghai-AS-AP - Shanghai Mobile Communications Co.,Ltd.",
       "country": "CN",
-      "score": 66.66,
-      "event_count": 132,
+      "score": 66.68,
+      "event_count": 139,
       "ip_count": 5,
-      "credential_events": 82,
+      "credential_events": 89,
       "cve_events": 8,
       "honeypots": [
         "bigippot:honeypot-01",
@@ -1181,7 +1182,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=82",
+        "credential_events=89",
         "cve_events=8",
         "multi_honeypot=5"
       ]
@@ -1211,10 +1212,10 @@
       "asn": "AS18403",
       "name": "FPT-VN - FPT Telecom Company",
       "country": "VN",
-      "score": 65.44,
-      "event_count": 2721,
+      "score": 65.54,
+      "event_count": 2768,
       "ip_count": 47,
-      "credential_events": 2675,
+      "credential_events": 2722,
       "cve_events": 0,
       "honeypots": [
         "collector:threatapp-01",
@@ -1225,7 +1226,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=2675",
+        "credential_events=2722",
         "multi_honeypot=5"
       ]
     },
@@ -1234,9 +1235,9 @@
       "name": "RPL-HK - RMP Protection Limited",
       "country": "HK",
       "score": 65.0,
-      "event_count": 44584,
+      "event_count": 44700,
       "ip_count": 8,
-      "credential_events": 25178,
+      "credential_events": 25239,
       "cve_events": 0,
       "honeypots": [
         "collector:threatapp-01",
@@ -1245,7 +1246,7 @@
       ],
       "ai_threat_level": null,
       "reasons": [
-        "credential_events=25178",
+        "credential_events=25239",
         "multi_honeypot=3"
       ]
     },
