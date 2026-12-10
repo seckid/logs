@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T07:09:59.846490Z",
+  "generated_at": "2026-12-10T08:11:42.538342Z",
   "period_days": 7,
-  "requests": 947848,
+  "requests": 954958,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 947848 honeypot events.",
+    "The last 7 days recorded 954958 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
-    "ASNs with the strongest credential or CVE density: AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC, AS197170 TECHTIES-AS TechTies Inc., AS45102 ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.."
+    "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC, AS197170 TECHTIES-AS TechTies Inc.."
   ],
   "actions": [
-    "Review AS396982 (GOOGLE-CLOUD-PLATFORM - Google LLC): 30044 events, 131 credential, 116 CVE.",
+    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 291034 events, 164547 credential, 49 CVE.",
     "CVE-2026-104935 is the highest volume (2871 matches) on ivantipot:honeypot-01."
   ],
   "cves": [
@@ -85,21 +85,30 @@
   ],
   "asns": [
     {
+      "asn": "AS207043",
+      "name": "DEDIK-IO DEDIK SERVICES LIMITED",
+      "country": "GB",
+      "score": 100.0,
+      "event_count": 291034,
+      "credential_events": 164547,
+      "cve_events": 49
+    },
+    {
       "asn": "AS396982",
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 30044,
+      "event_count": 30058,
       "credential_events": 131,
-      "cve_events": 116
+      "cve_events": 117
     },
     {
       "asn": "AS197170",
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 28897,
-      "credential_events": 14513,
+      "event_count": 29103,
+      "credential_events": 14630,
       "cve_events": 58
     },
     {
@@ -116,7 +125,7 @@
       "name": "OVH OVH SAS",
       "country": "FR",
       "score": 100.0,
-      "event_count": 8775,
+      "event_count": 8786,
       "credential_events": 362,
       "cve_events": 38
     },
@@ -125,38 +134,29 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 7889,
+      "event_count": 7892,
       "credential_events": 2204,
-      "cve_events": 145
+      "cve_events": 161
     },
     {
       "asn": "AS51167",
       "name": "CONTABO Contabo GmbH",
       "country": "DE",
-      "score": 99.98,
-      "event_count": 4991,
-      "credential_events": 4258,
+      "score": 100.0,
+      "event_count": 4998,
+      "credential_events": 4265,
       "cve_events": 90
     },
     {
       "asn": "AS24940",
       "name": "HETZNER-AS Hetzner Online GmbH",
       "country": "DE",
-      "score": 99.86,
-      "event_count": 4928,
+      "score": 99.87,
+      "event_count": 4935,
       "credential_events": 206,
       "cve_events": 43
-    },
-    {
-      "asn": "AS31898",
-      "name": "ORACLE-BMC-31898 - Oracle Corporation",
-      "country": "US",
-      "score": 96.6,
-      "event_count": 3301,
-      "credential_events": 578,
-      "cve_events": 84
     }
   ],
   "narrative": "",
-  "facts_hash": "b50bca57c5653cf1"
+  "facts_hash": "ac39af4655d30542"
 }
