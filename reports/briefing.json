@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T16:14:03.607676Z",
+  "generated_at": "2026-12-10T17:12:43.562666Z",
   "period_days": 7,
-  "requests": 993226,
+  "requests": 996978,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 993226 honeypot events.",
+    "The last 7 days recorded 996978 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
     "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS197170 TECHTIES-AS TechTies Inc., AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC."
   ],
   "actions": [
-    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 300484 events, 169963 credential, 49 CVE.",
+    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 301486 events, 170527 credential, 49 CVE.",
     "CVE-2026-104935 is the highest volume (2871 matches) on ivantipot:honeypot-01."
   ],
   "cves": [
@@ -48,22 +48,22 @@
       ]
     },
     {
-      "cve": "CVE-2025-22457",
-      "count": 1407,
-      "severity": "Critical",
-      "sources": [
-        "ivantipot:honeypot-01"
-      ]
-    },
-    {
       "cve": "CVE-2026-142748",
-      "count": 1170,
+      "count": 1638,
       "severity": "Critical",
       "sources": [
         "bigippot:honeypot-01",
         "centrestackpot:honeypot-01",
         "owapot:honeypot-01",
         "sharepointpot:honeypot-01"
+      ]
+    },
+    {
+      "cve": "CVE-2025-22457",
+      "count": 1407,
+      "severity": "Critical",
+      "sources": [
+        "ivantipot:honeypot-01"
       ]
     },
     {
@@ -92,8 +92,8 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 100.0,
-      "event_count": 300484,
-      "credential_events": 169963,
+      "event_count": 301486,
+      "credential_events": 170527,
       "cve_events": 49
     },
     {
@@ -101,8 +101,8 @@
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 30517,
-      "credential_events": 15330,
+      "event_count": 30633,
+      "credential_events": 15397,
       "cve_events": 60
     },
     {
@@ -110,9 +110,9 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 30097,
+      "event_count": 30109,
       "credential_events": 131,
-      "cve_events": 121
+      "cve_events": 122
     },
     {
       "asn": "AS45102",
@@ -146,7 +146,7 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 7961,
+      "event_count": 7969,
       "credential_events": 2204,
       "cve_events": 168
     },
@@ -161,5 +161,5 @@
     }
   ],
   "narrative": "",
-  "facts_hash": "de5919c69532d8ab"
+  "facts_hash": "07a1a10f0df5436e"
 }
