@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T11:11:36.557283Z",
+  "generated_at": "2026-12-10T12:15:28.799518Z",
   "period_days": 7,
-  "requests": 971155,
+  "requests": 977054,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 971155 honeypot events.",
+    "The last 7 days recorded 977054 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
-    "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC, AS197170 TECHTIES-AS TechTies Inc.."
+    "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS197170 TECHTIES-AS TechTies Inc., AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC."
   ],
   "actions": [
-    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 295342 events, 167008 credential, 49 CVE.",
+    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 296892 events, 167897 credential, 49 CVE.",
     "CVE-2026-104935 is the highest volume (2871 matches) on ivantipot:honeypot-01."
   ],
   "cves": [
@@ -64,6 +64,17 @@
       ]
     },
     {
+      "cve": "CVE-2026-142748",
+      "count": 822,
+      "severity": "Critical",
+      "sources": [
+        "bigippot:honeypot-01",
+        "centrestackpot:honeypot-01",
+        "owapot:honeypot-01",
+        "sharepointpot:honeypot-01"
+      ]
+    },
+    {
       "cve": "CVE-2024-4577",
       "count": 790,
       "severity": "Critical",
@@ -71,17 +82,6 @@
         "bigippot:honeypot-01",
         "front:honeypot-01",
         "ivantipot:honeypot-01",
-        "sharepointpot:honeypot-01"
-      ]
-    },
-    {
-      "cve": "CVE-2026-142748",
-      "count": 778,
-      "severity": "Critical",
-      "sources": [
-        "bigippot:honeypot-01",
-        "centrestackpot:honeypot-01",
-        "owapot:honeypot-01",
         "sharepointpot:honeypot-01"
       ]
     }
@@ -92,27 +92,27 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 100.0,
-      "event_count": 295342,
-      "credential_events": 167008,
+      "event_count": 296892,
+      "credential_events": 167897,
       "cve_events": 49
-    },
-    {
-      "asn": "AS396982",
-      "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
-      "country": "US",
-      "score": 100.0,
-      "event_count": 30075,
-      "credential_events": 131,
-      "cve_events": 118
     },
     {
       "asn": "AS197170",
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 29868,
-      "credential_events": 14962,
+      "event_count": 30081,
+      "credential_events": 15086,
       "cve_events": 60
+    },
+    {
+      "asn": "AS396982",
+      "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
+      "country": "US",
+      "score": 100.0,
+      "event_count": 30079,
+      "credential_events": 131,
+      "cve_events": 118
     },
     {
       "asn": "AS45102",
@@ -128,8 +128,8 @@
       "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
       "country": "CN",
       "score": 100.0,
-      "event_count": 10721,
-      "credential_events": 9413,
+      "event_count": 10724,
+      "credential_events": 9414,
       "cve_events": 39
     },
     {
@@ -137,7 +137,7 @@
       "name": "OVH OVH SAS",
       "country": "FR",
       "score": 100.0,
-      "event_count": 8803,
+      "event_count": 8807,
       "credential_events": 362,
       "cve_events": 38
     },
@@ -146,20 +146,20 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 7903,
+      "event_count": 7916,
       "credential_events": 2204,
-      "cve_events": 161
+      "cve_events": 167
     },
     {
-      "asn": "AS51167",
-      "name": "CONTABO Contabo GmbH",
+      "asn": "AS24940",
+      "name": "HETZNER-AS Hetzner Online GmbH",
       "country": "DE",
       "score": 100.0,
-      "event_count": 5000,
-      "credential_events": 4265,
-      "cve_events": 90
+      "event_count": 5003,
+      "credential_events": 207,
+      "cve_events": 66
     }
   ],
   "narrative": "",
-  "facts_hash": "b5c67f9b13ef7fbf"
+  "facts_hash": "484485469c7bf09d"
 }
