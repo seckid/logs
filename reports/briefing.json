@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-10T10:13:46.774123Z",
+  "generated_at": "2026-12-10T11:11:36.557283Z",
   "period_days": 7,
-  "requests": 967094,
+  "requests": 971155,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 967094 honeypot events.",
+    "The last 7 days recorded 971155 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
     "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC, AS197170 TECHTIES-AS TechTies Inc.."
   ],
   "actions": [
-    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 294723 events, 166658 credential, 49 CVE.",
+    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 295342 events, 167008 credential, 49 CVE.",
     "CVE-2026-104935 is the highest volume (2871 matches) on ivantipot:honeypot-01."
   ],
   "cves": [
@@ -76,7 +76,7 @@
     },
     {
       "cve": "CVE-2026-142748",
-      "count": 726,
+      "count": 778,
       "severity": "Critical",
       "sources": [
         "bigippot:honeypot-01",
@@ -92,8 +92,8 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 100.0,
-      "event_count": 294723,
-      "credential_events": 166658,
+      "event_count": 295342,
+      "credential_events": 167008,
       "cve_events": 49
     },
     {
@@ -101,7 +101,7 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 30064,
+      "event_count": 30075,
       "credential_events": 131,
       "cve_events": 118
     },
@@ -110,8 +110,8 @@
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 29778,
-      "credential_events": 14913,
+      "event_count": 29868,
+      "credential_events": 14962,
       "cve_events": 60
     },
     {
@@ -124,11 +124,20 @@
       "cve_events": 115
     },
     {
+      "asn": "AS4134",
+      "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
+      "country": "CN",
+      "score": 100.0,
+      "event_count": 10721,
+      "credential_events": 9413,
+      "cve_events": 39
+    },
+    {
       "asn": "AS16276",
       "name": "OVH OVH SAS",
       "country": "FR",
       "score": 100.0,
-      "event_count": 8789,
+      "event_count": 8803,
       "credential_events": 362,
       "cve_events": 38
     },
@@ -137,7 +146,7 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 7893,
+      "event_count": 7903,
       "credential_events": 2204,
       "cve_events": 161
     },
@@ -146,20 +155,11 @@
       "name": "CONTABO Contabo GmbH",
       "country": "DE",
       "score": 100.0,
-      "event_count": 4999,
+      "event_count": 5000,
       "credential_events": 4265,
       "cve_events": 90
-    },
-    {
-      "asn": "AS24940",
-      "name": "HETZNER-AS Hetzner Online GmbH",
-      "country": "DE",
-      "score": 99.87,
-      "event_count": 4937,
-      "credential_events": 206,
-      "cve_events": 43
     }
   ],
   "narrative": "",
-  "facts_hash": "4877d7dca1b52516"
+  "facts_hash": "b5c67f9b13ef7fbf"
 }
