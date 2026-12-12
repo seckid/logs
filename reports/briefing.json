@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-12T03:14:16.161980Z",
+  "generated_at": "2026-12-12T04:13:10.097745Z",
   "period_days": 7,
-  "requests": 923726,
+  "requests": 928763,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 923726 honeypot events.",
+    "The last 7 days recorded 928763 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
     "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS197170 TECHTIES-AS TechTies Inc., AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC."
   ],
   "actions": [
-    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 323760 events, 183306 credential, 106 CVE.",
-    "CVE-2026-142748 is the highest volume (5652 matches) on bigippot:honeypot-01, centrestackpot:honeypot-01, citrixpot:honeypot-01, front:honeypot-01, owapot:honeypot-01, panospot:honeypot-01."
+    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 324936 events, 183979 credential, 106 CVE.",
+    "CVE-2026-142748 is the highest volume (5769 matches) on bigippot:honeypot-01, centrestackpot:honeypot-01, citrixpot:honeypot-01, front:honeypot-01, owapot:honeypot-01, panospot:honeypot-01."
   ],
   "cves": [
     {
       "cve": "CVE-2026-142748",
-      "count": 5652,
+      "count": 5769,
       "severity": "Critical",
       "sources": [
         "bigippot:honeypot-01",
@@ -78,9 +78,10 @@
     },
     {
       "cve": "CVE-2026-105519",
-      "count": 822,
+      "count": 834,
       "severity": "Critical",
       "sources": [
+        "bigippot:honeypot-01",
         "centrestackpot:honeypot-01",
         "owapot:honeypot-01",
         "sharepointpot:honeypot-01"
@@ -93,8 +94,8 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 100.0,
-      "event_count": 323760,
-      "credential_events": 183306,
+      "event_count": 324936,
+      "credential_events": 183979,
       "cve_events": 106
     },
     {
@@ -102,8 +103,8 @@
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 33595,
-      "credential_events": 16936,
+      "event_count": 33729,
+      "credential_events": 17011,
       "cve_events": 68
     },
     {
@@ -111,9 +112,9 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 32196,
+      "event_count": 32220,
       "credential_events": 132,
-      "cve_events": 131
+      "cve_events": 132
     },
     {
       "asn": "AS45102",
@@ -129,8 +130,8 @@
       "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
       "country": "CN",
       "score": 100.0,
-      "event_count": 11600,
-      "credential_events": 10210,
+      "event_count": 11602,
+      "credential_events": 10212,
       "cve_events": 57
     },
     {
@@ -156,11 +157,11 @@
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 8352,
+      "event_count": 8359,
       "credential_events": 2207,
-      "cve_events": 178
+      "cve_events": 179
     }
   ],
   "narrative": "",
-  "facts_hash": "eb5d775ded62dfec"
+  "facts_hash": "542920afaf4a7e38"
 }
