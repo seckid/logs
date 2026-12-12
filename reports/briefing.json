@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-12T15:13:33.230171Z",
+  "generated_at": "2026-12-12T16:12:15.949171Z",
   "period_days": 7,
-  "requests": 988077,
+  "requests": 992930,
   "headline": "8 CVEs and 8 ASNs to review",
   "paragraphs": [
-    "The last 7 days recorded 988077 honeypot events.",
+    "The last 7 days recorded 992930 honeypot events.",
     "CVE counts are detection-rule matches. They are not confirmed compromises.",
     "ASNs with the strongest credential or CVE density: AS207043 DEDIK-IO DEDIK SERVICES LIMITED, AS197170 TECHTIES-AS TechTies Inc., AS396982 GOOGLE-CLOUD-PLATFORM - Google LLC."
   ],
   "actions": [
-    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 334710 events, 189623 credential, 147 CVE.",
-    "CVE-2026-142748 is the highest volume (7740 matches) on bigippot:honeypot-01, centrestackpot:honeypot-01, citrixpot:honeypot-01, front:honeypot-01, moveitpot:honeypot-01, owapot:honeypot-01."
+    "Review AS207043 (DEDIK-IO DEDIK SERVICES LIMITED): 334808 events, 189680 credential, 147 CVE.",
+    "CVE-2026-142748 is the highest volume (7896 matches) on bigippot:honeypot-01, centrestackpot:honeypot-01, citrixpot:honeypot-01, front:honeypot-01, moveitpot:honeypot-01, owapot:honeypot-01."
   ],
   "cves": [
     {
       "cve": "CVE-2026-142748",
-      "count": 7740,
+      "count": 7896,
       "severity": "Critical",
       "sources": [
         "bigippot:honeypot-01",
@@ -46,11 +46,12 @@
     },
     {
       "cve": "CVE-2026-105519",
-      "count": 2128,
+      "count": 2284,
       "severity": "Critical",
       "sources": [
         "bigippot:honeypot-01",
         "centrestackpot:honeypot-01",
+        "citrixpot:honeypot-01",
         "moveitpot:honeypot-01",
         "owapot:honeypot-01",
         "sharepointpot:honeypot-01"
@@ -95,8 +96,8 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 100.0,
-      "event_count": 334710,
-      "credential_events": 189623,
+      "event_count": 334808,
+      "credential_events": 189680,
       "cve_events": 147
     },
     {
@@ -104,8 +105,8 @@
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 34943,
-      "credential_events": 17699,
+      "event_count": 34967,
+      "credential_events": 17709,
       "cve_events": 74
     },
     {
@@ -113,7 +114,7 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 32822,
+      "event_count": 32845,
       "credential_events": 133,
       "cve_events": 174
     },
@@ -122,7 +123,7 @@
       "name": "ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",
       "country": "CN",
       "score": 100.0,
-      "event_count": 17098,
+      "event_count": 17112,
       "credential_events": 14080,
       "cve_events": 115
     },
@@ -131,8 +132,8 @@
       "name": "CHINANET-BACKBONE - No.31,Jin-rong Street",
       "country": "CN",
       "score": 100.0,
-      "event_count": 11671,
-      "credential_events": 10221,
+      "event_count": 11675,
+      "credential_events": 10224,
       "cve_events": 115
     },
     {
@@ -140,8 +141,8 @@
       "name": "ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd.",
       "country": "CN",
       "score": 100.0,
-      "event_count": 11236,
-      "credential_events": 9536,
+      "event_count": 11244,
+      "credential_events": 9544,
       "cve_events": 60
     },
     {
@@ -149,20 +150,20 @@
       "name": "OVH OVH SAS",
       "country": "FR",
       "score": 100.0,
-      "event_count": 9213,
+      "event_count": 9217,
       "credential_events": 363,
-      "cve_events": 78
+      "cve_events": 79
     },
     {
       "asn": "AS14061",
       "name": "DIGITALOCEAN-ASN - DigitalOcean, LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 8562,
+      "event_count": 8577,
       "credential_events": 2209,
       "cve_events": 211
     }
   ],
   "narrative": "",
-  "facts_hash": "8aeb0f24726bbcdc"
+  "facts_hash": "2fcb63d8e1ff7fcf"
 }
