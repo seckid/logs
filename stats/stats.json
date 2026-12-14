@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T01:10:04.332365Z",
+  "generated_at": "2026-12-14T02:09:46.529587Z",
   "period_days": 90,
-  "total_events": 3611833,
-  "unique_ips": 219206,
+  "total_events": 3616246,
+  "unique_ips": 219255,
   "honeypots": [
     "bigippot:honeypot-01",
     "centrestackpot:honeypot-01",
@@ -22,22 +22,22 @@
     "zimbrapot:honeypot-01"
   ],
   "totals_by_source": {
-    "rdppot:honeypot-01": 11296,
+    "rdppot:honeypot-01": 11316,
     "moveitpot:honeypot-01": 2735,
-    "front:honeypot-01": 94406,
-    "sshppot:honeypot-01": 194283,
-    "bigippot:honeypot-01": 310127,
-    "fortipot:honeypot-01": 457280,
+    "front:honeypot-01": 94407,
+    "sshppot:honeypot-01": 194285,
+    "bigippot:honeypot-01": 312029,
+    "fortipot:honeypot-01": 457329,
     "zimbrapot:honeypot-01": 12,
-    "sharepointpot:honeypot-01": 42831,
-    "centrestackpot:honeypot-01": 32537,
-    "collector:threatapp-01": 1482916,
-    "ivantipot:honeypot-01": 14630,
-    "panospot:honeypot-01": 909025,
-    "citrixpot:honeypot-01": 43761,
-    "phppot:honeypot-01": 2038,
-    "nodepot:honeypot-01": 10257,
-    "owapot:honeypot-01": 3659
+    "sharepointpot:honeypot-01": 43185,
+    "centrestackpot:honeypot-01": 32629,
+    "collector:threatapp-01": 1482920,
+    "ivantipot:honeypot-01": 14681,
+    "panospot:honeypot-01": 910745,
+    "citrixpot:honeypot-01": 43807,
+    "phppot:honeypot-01": 2087,
+    "nodepot:honeypot-01": 10308,
+    "owapot:honeypot-01": 3717
   },
   "events_per_day": {
     "2026-09-15": {
@@ -1260,29 +1260,29 @@
       "total": 98038
     },
     "2026-12-14": {
-      "front:honeypot-01": 1,
-      "owapot:honeypot-01": 8,
-      "ivantipot:honeypot-01": 8,
-      "rdppot:honeypot-01": 15,
-      "sshppot:honeypot-01": 23,
+      "front:honeypot-01": 2,
+      "owapot:honeypot-01": 66,
+      "ivantipot:honeypot-01": 59,
+      "rdppot:honeypot-01": 35,
+      "sshppot:honeypot-01": 25,
       "moveitpot:honeypot-01": 8,
-      "citrixpot:honeypot-01": 6,
-      "fortipot:honeypot-01": 16,
-      "centrestackpot:honeypot-01": 118,
-      "phppot:honeypot-01": 11,
-      "collector:threatapp-01": 5,
-      "sharepointpot:honeypot-01": 247,
-      "bigippot:honeypot-01": 2020,
-      "panospot:honeypot-01": 1857,
-      "nodepot:honeypot-01": 3,
-      "total": 4346
+      "citrixpot:honeypot-01": 53,
+      "fortipot:honeypot-01": 65,
+      "centrestackpot:honeypot-01": 210,
+      "phppot:honeypot-01": 60,
+      "collector:threatapp-01": 9,
+      "sharepointpot:honeypot-01": 601,
+      "bigippot:honeypot-01": 3922,
+      "panospot:honeypot-01": 3573,
+      "nodepot:honeypot-01": 54,
+      "total": 8742
     }
   },
   "top_credentials": [
     {
       "username": "support",
       "password": "support",
-      "count": 1827
+      "count": 1828
     },
     {
       "username": "root",
@@ -1410,6 +1410,16 @@
       "count": 180
     },
     {
+      "username": "jaguar",
+      "password": "jaguar",
+      "count": 179
+    },
+    {
+      "username": "psycho",
+      "password": "psycho",
+      "count": 179
+    },
+    {
       "username": "admin",
       "password": "zzz1314",
       "count": 178
@@ -1518,16 +1528,6 @@
       "username": "rnd",
       "password": "rnd",
       "count": 166
-    },
-    {
-      "username": "baza",
-      "password": "baza",
-      "count": 165
-    },
-    {
-      "username": "lena",
-      "password": "lena",
-      "count": 165
     }
   ],
   "top_usernames": [
@@ -1541,7 +1541,7 @@
     },
     {
       "username": "support",
-      "count": 1827
+      "count": 1828
     },
     {
       "username": "user",
@@ -1592,6 +1592,14 @@
       "count": 180
     },
     {
+      "username": "jaguar",
+      "count": 179
+    },
+    {
+      "username": "psycho",
+      "count": 179
+    },
+    {
       "username": "madison",
       "count": 176
     },
@@ -1602,14 +1610,6 @@
     {
       "username": "psych",
       "count": 174
-    },
-    {
-      "username": "webaccess",
-      "count": 173
-    },
-    {
-      "username": "operator",
-      "count": 172
     }
   ],
   "top_passwords": [
@@ -1619,7 +1619,7 @@
     },
     {
       "password": "support",
-      "count": 1827
+      "count": 1828
     },
     {
       "password": "admin",
@@ -1696,12 +1696,12 @@
   ],
   "brute_force": {
     "summary": {
-      "attempt_count": 1357619,
-      "unique_ips": 12053,
-      "unique_pairs": 313655,
+      "attempt_count": 1359705,
+      "unique_ips": 12054,
+      "unique_pairs": 313659,
       "success_count": 2141,
-      "failure_count": 105985,
-      "unknown_outcome_count": 1249493
+      "failure_count": 105987,
+      "unknown_outcome_count": 1251577
     },
     "top_source_ips": [
       {
@@ -2015,407 +2015,407 @@
         "ip": "94.26.0.168",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 8138,
-        "unique_usernames": 1583,
-        "unique_passwords": 245,
+        "attempt_count": 8166,
+        "unique_usernames": 1590,
+        "unique_passwords": 252,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:14:55.634360Z",
-        "last_seen": "2026-12-14T00:56:00.495408Z",
+        "last_seen": "2026-12-14T01:59:33.696529Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.138",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 8131,
-        "unique_usernames": 1578,
-        "unique_passwords": 245,
+        "attempt_count": 8159,
+        "unique_usernames": 1585,
+        "unique_passwords": 252,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:19:38.688867Z",
-        "last_seen": "2026-12-14T00:58:32.158654Z",
+        "last_seen": "2026-12-14T02:01:44.160955Z",
         "success_count": 0
       },
       {
         "ip": "151.243.18.101",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 8010,
-        "unique_usernames": 1533,
-        "unique_passwords": 234,
+        "attempt_count": 8030,
+        "unique_usernames": 1538,
+        "unique_passwords": 239,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:47.505895Z",
-        "last_seen": "2026-12-14T00:56:09.350204Z",
+        "last_seen": "2026-12-14T01:56:18.334309Z",
         "success_count": 0
       },
       {
         "ip": "151.240.151.59",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7945,
-        "unique_usernames": 1535,
-        "unique_passwords": 263,
+        "attempt_count": 7965,
+        "unique_usernames": 1540,
+        "unique_passwords": 268,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:58:44.441461Z",
-        "last_seen": "2026-12-14T01:01:34.101594Z",
+        "last_seen": "2026-12-14T01:57:06.673919Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.194",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7935,
-        "unique_usernames": 1531,
-        "unique_passwords": 253,
+        "attempt_count": 7963,
+        "unique_usernames": 1538,
+        "unique_passwords": 260,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:34.904378Z",
-        "last_seen": "2026-12-14T00:59:37.797215Z",
+        "last_seen": "2026-12-14T02:03:10.056637Z",
         "success_count": 0
       },
       {
         "ip": "96.62.224.66",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7584,
-        "unique_usernames": 1457,
-        "unique_passwords": 241,
+        "attempt_count": 7604,
+        "unique_usernames": 1462,
+        "unique_passwords": 246,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:05:08.504146Z",
-        "last_seen": "2026-12-14T00:59:39.349440Z",
+        "last_seen": "2026-12-14T02:02:55.815522Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.227",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7574,
-        "unique_usernames": 1439,
-        "unique_passwords": 240,
+        "attempt_count": 7599,
+        "unique_usernames": 1445,
+        "unique_passwords": 246,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:12.179910Z",
-        "last_seen": "2026-12-14T01:03:25.773975Z",
+        "last_seen": "2026-12-14T01:56:55.373924Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.247",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7460,
-        "unique_usernames": 1419,
-        "unique_passwords": 241,
+        "attempt_count": 7476,
+        "unique_usernames": 1423,
+        "unique_passwords": 245,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:56.508511Z",
-        "last_seen": "2026-12-14T01:04:33.774979Z",
+        "last_seen": "2026-12-14T01:54:59.580082Z",
         "success_count": 0
       },
       {
         "ip": "93.152.223.250",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 7353,
-        "unique_usernames": 1414,
-        "unique_passwords": 246,
+        "attempt_count": 7373,
+        "unique_usernames": 1419,
+        "unique_passwords": 250,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:15.614165Z",
-        "last_seen": "2026-12-14T01:00:02.399086Z",
+        "last_seen": "2026-12-14T01:58:53.908662Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.179",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7117,
-        "unique_usernames": 1342,
-        "unique_passwords": 257,
+        "attempt_count": 7139,
+        "unique_usernames": 1348,
+        "unique_passwords": 263,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:59:22.453387Z",
-        "last_seen": "2026-12-14T01:00:08.315281Z",
+        "last_seen": "2026-12-14T02:05:19.604381Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.87",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 7108,
-        "unique_usernames": 1344,
-        "unique_passwords": 191,
+        "attempt_count": 7128,
+        "unique_usernames": 1349,
+        "unique_passwords": 196,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:13:45.930151Z",
-        "last_seen": "2026-12-14T00:55:33.586137Z",
+        "last_seen": "2026-12-14T01:55:16.982544Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.166",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7089,
-        "unique_usernames": 1333,
-        "unique_passwords": 259,
+        "attempt_count": 7109,
+        "unique_usernames": 1338,
+        "unique_passwords": 264,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:14:05.817153Z",
-        "last_seen": "2026-12-14T01:04:02.264816Z",
+        "last_seen": "2026-12-14T01:59:00.108443Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.230",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7051,
-        "unique_usernames": 1313,
-        "unique_passwords": 222,
+        "attempt_count": 7071,
+        "unique_usernames": 1318,
+        "unique_passwords": 227,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:15:55.015331Z",
-        "last_seen": "2026-12-14T01:01:43.471728Z",
+        "last_seen": "2026-12-14T01:53:31.407199Z",
         "success_count": 0
       },
       {
         "ip": "167.148.195.135",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7047,
-        "unique_usernames": 1333,
-        "unique_passwords": 235,
+        "attempt_count": 7063,
+        "unique_usernames": 1336,
+        "unique_passwords": 238,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:13:06.287681Z",
-        "last_seen": "2026-12-14T01:02:48.997103Z",
+        "last_seen": "2026-12-14T01:54:38.825326Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.229",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7002,
-        "unique_usernames": 1291,
-        "unique_passwords": 235,
+        "attempt_count": 7022,
+        "unique_usernames": 1296,
+        "unique_passwords": 240,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:20:17.799397Z",
-        "last_seen": "2026-12-14T00:53:32.724320Z",
+        "last_seen": "2026-12-14T02:02:48.107053Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.153",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6965,
-        "unique_usernames": 1299,
-        "unique_passwords": 269,
+        "attempt_count": 6989,
+        "unique_usernames": 1305,
+        "unique_passwords": 275,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:00.100421Z",
-        "last_seen": "2026-12-14T01:01:37.330754Z",
+        "last_seen": "2026-12-14T01:56:43.850945Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.156",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6905,
-        "unique_usernames": 1310,
-        "unique_passwords": 262,
+        "attempt_count": 6925,
+        "unique_usernames": 1315,
+        "unique_passwords": 267,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:13:51.188457Z",
-        "last_seen": "2026-12-14T00:57:55.121864Z",
+        "last_seen": "2026-12-14T01:55:25.939538Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.159",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6768,
-        "unique_usernames": 1267,
-        "unique_passwords": 285,
+        "attempt_count": 6788,
+        "unique_usernames": 1272,
+        "unique_passwords": 290,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:18:31.344722Z",
-        "last_seen": "2026-12-14T01:03:03.681035Z",
+        "last_seen": "2026-12-14T02:04:40.320765Z",
         "success_count": 0
       },
       {
         "ip": "96.62.224.5",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 6670,
-        "unique_usernames": 1232,
-        "unique_passwords": 190,
+        "attempt_count": 6686,
+        "unique_usernames": 1236,
+        "unique_passwords": 194,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:28.130564Z",
-        "last_seen": "2026-12-14T01:02:22.015201Z",
+        "last_seen": "2026-12-14T01:52:55.146106Z",
         "success_count": 0
       },
       {
         "ip": "93.152.215.205",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 6635,
-        "unique_usernames": 1648,
-        "unique_passwords": 256,
+        "attempt_count": 6659,
+        "unique_usernames": 1654,
+        "unique_passwords": 262,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-30T16:19:52.409513Z",
-        "last_seen": "2026-12-14T00:57:03.149986Z",
+        "last_seen": "2026-12-14T02:02:40.373197Z",
         "success_count": 0
       },
       {
         "ip": "93.152.211.28",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 6579,
-        "unique_usernames": 1206,
-        "unique_passwords": 245,
+        "attempt_count": 6597,
+        "unique_usernames": 1210,
+        "unique_passwords": 249,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:20:18.792169Z",
-        "last_seen": "2026-12-14T01:03:13.798229Z",
+        "last_seen": "2026-12-14T01:53:44.298459Z",
         "success_count": 0
       },
       {
         "ip": "93.152.211.44",
         "asn": null,
         "asn_name": null,
-        "attempt_count": 6556,
-        "unique_usernames": 1200,
-        "unique_passwords": 243,
+        "attempt_count": 6576,
+        "unique_usernames": 1205,
+        "unique_passwords": 248,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:14:07.543179Z",
-        "last_seen": "2026-12-14T00:53:12.236959Z",
+        "last_seen": "2026-12-14T01:57:58.017621Z",
         "success_count": 0
       },
       {
         "ip": "192.109.200.28",
         "asn": "AS197170",
         "asn_name": "TECHTIES-AS TechTies Inc.",
-        "attempt_count": 6488,
-        "unique_usernames": 1612,
-        "unique_passwords": 260,
+        "attempt_count": 6508,
+        "unique_usernames": 1617,
+        "unique_passwords": 265,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-30T16:58:39.699523Z",
-        "last_seen": "2026-12-14T01:02:57.085104Z",
+        "last_seen": "2026-12-14T01:58:07.584828Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.152",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6315,
-        "unique_usernames": 1139,
-        "unique_passwords": 266,
+        "attempt_count": 6335,
+        "unique_usernames": 1144,
+        "unique_passwords": 271,
         "honeypots": [
           "fortipot:honeypot-01",
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-21T21:08:02.035Z",
-        "last_seen": "2026-12-14T01:00:31.475989Z",
+        "last_seen": "2026-12-14T01:58:26.155601Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.160",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6232,
-        "unique_usernames": 1128,
-        "unique_passwords": 263,
+        "attempt_count": 6252,
+        "unique_usernames": 1133,
+        "unique_passwords": 268,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:08:22.356935Z",
-        "last_seen": "2026-12-14T01:02:27.711278Z",
+        "last_seen": "2026-12-14T02:01:02.833643Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.149",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 6211,
-        "unique_usernames": 1152,
-        "unique_passwords": 220,
+        "attempt_count": 6226,
+        "unique_usernames": 1156,
+        "unique_passwords": 224,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:09:02.633439Z",
-        "last_seen": "2026-12-14T00:48:48.441463Z",
+        "last_seen": "2026-12-14T02:03:42.509790Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.155",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6151,
-        "unique_usernames": 1104,
-        "unique_passwords": 232,
+        "attempt_count": 6159,
+        "unique_usernames": 1106,
+        "unique_passwords": 234,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:09:23.345498Z",
-        "last_seen": "2026-12-14T01:00:24.754190Z",
+        "last_seen": "2026-12-14T01:45:57.341641Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.157",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6143,
-        "unique_usernames": 1104,
-        "unique_passwords": 234,
+        "attempt_count": 6154,
+        "unique_usernames": 1106,
+        "unique_passwords": 236,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:10:19.066823Z",
-        "last_seen": "2026-12-14T01:03:58.635459Z",
+        "last_seen": "2026-12-14T01:50:06.797544Z",
         "success_count": 0
       },
       {
         "ip": "94.26.83.113",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 6094,
-        "unique_usernames": 1098,
-        "unique_passwords": 186,
+        "attempt_count": 6114,
+        "unique_usernames": 1103,
+        "unique_passwords": 191,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:05:32.395495Z",
-        "last_seen": "2026-12-14T00:57:48.580999Z",
+        "last_seen": "2026-12-14T02:00:01.821064Z",
         "success_count": 0
       }
     ],
@@ -2731,266 +2731,266 @@
         "ip": "94.26.0.168",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 8138,
-        "unique_usernames": 1583,
-        "unique_passwords": 245,
+        "attempt_count": 8166,
+        "unique_usernames": 1590,
+        "unique_passwords": 252,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:14:55.634360Z",
-        "last_seen": "2026-12-14T00:56:00.495408Z",
+        "last_seen": "2026-12-14T01:59:33.696529Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.138",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 8131,
-        "unique_usernames": 1578,
-        "unique_passwords": 245,
+        "attempt_count": 8159,
+        "unique_usernames": 1585,
+        "unique_passwords": 252,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:19:38.688867Z",
-        "last_seen": "2026-12-14T00:58:32.158654Z",
+        "last_seen": "2026-12-14T02:01:44.160955Z",
         "success_count": 0
       },
       {
         "ip": "151.243.18.101",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 8010,
-        "unique_usernames": 1533,
-        "unique_passwords": 234,
+        "attempt_count": 8030,
+        "unique_usernames": 1538,
+        "unique_passwords": 239,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:47.505895Z",
-        "last_seen": "2026-12-14T00:56:09.350204Z",
+        "last_seen": "2026-12-14T01:56:18.334309Z",
         "success_count": 0
       },
       {
         "ip": "151.240.151.59",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7945,
-        "unique_usernames": 1535,
-        "unique_passwords": 263,
+        "attempt_count": 7965,
+        "unique_usernames": 1540,
+        "unique_passwords": 268,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:58:44.441461Z",
-        "last_seen": "2026-12-14T01:01:34.101594Z",
+        "last_seen": "2026-12-14T01:57:06.673919Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.194",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7935,
-        "unique_usernames": 1531,
-        "unique_passwords": 253,
+        "attempt_count": 7963,
+        "unique_usernames": 1538,
+        "unique_passwords": 260,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:34.904378Z",
-        "last_seen": "2026-12-14T00:59:37.797215Z",
+        "last_seen": "2026-12-14T02:03:10.056637Z",
         "success_count": 0
       },
       {
         "ip": "96.62.224.66",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7584,
-        "unique_usernames": 1457,
-        "unique_passwords": 241,
+        "attempt_count": 7604,
+        "unique_usernames": 1462,
+        "unique_passwords": 246,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:05:08.504146Z",
-        "last_seen": "2026-12-14T00:59:39.349440Z",
+        "last_seen": "2026-12-14T02:02:55.815522Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.227",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7574,
-        "unique_usernames": 1439,
-        "unique_passwords": 240,
+        "attempt_count": 7599,
+        "unique_usernames": 1445,
+        "unique_passwords": 246,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:12.179910Z",
-        "last_seen": "2026-12-14T01:03:25.773975Z",
+        "last_seen": "2026-12-14T01:56:55.373924Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.247",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7460,
-        "unique_usernames": 1419,
-        "unique_passwords": 241,
+        "attempt_count": 7476,
+        "unique_usernames": 1423,
+        "unique_passwords": 245,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:57:56.508511Z",
-        "last_seen": "2026-12-14T01:04:33.774979Z",
+        "last_seen": "2026-12-14T01:54:59.580082Z",
         "success_count": 0
       },
       {
         "ip": "93.152.223.250",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 7353,
-        "unique_usernames": 1414,
-        "unique_passwords": 246,
+        "attempt_count": 7373,
+        "unique_usernames": 1419,
+        "unique_passwords": 250,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:15.614165Z",
-        "last_seen": "2026-12-14T01:00:02.399086Z",
+        "last_seen": "2026-12-14T01:58:53.908662Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.179",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7117,
-        "unique_usernames": 1342,
-        "unique_passwords": 257,
+        "attempt_count": 7139,
+        "unique_usernames": 1348,
+        "unique_passwords": 263,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T09:59:22.453387Z",
-        "last_seen": "2026-12-14T01:00:08.315281Z",
+        "last_seen": "2026-12-14T02:05:19.604381Z",
         "success_count": 0
       },
       {
         "ip": "94.26.0.87",
         "asn": "AS135388",
         "asn_name": "RPL-HK - RMP Protection Limited",
-        "attempt_count": 7108,
-        "unique_usernames": 1344,
-        "unique_passwords": 191,
+        "attempt_count": 7128,
+        "unique_usernames": 1349,
+        "unique_passwords": 196,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:13:45.930151Z",
-        "last_seen": "2026-12-14T00:55:33.586137Z",
+        "last_seen": "2026-12-14T01:55:16.982544Z",
         "success_count": 0
       },
       {
         "ip": "93.152.206.166",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7089,
-        "unique_usernames": 1333,
-        "unique_passwords": 259,
+        "attempt_count": 7109,
+        "unique_usernames": 1338,
+        "unique_passwords": 264,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:14:05.817153Z",
-        "last_seen": "2026-12-14T01:04:02.264816Z",
+        "last_seen": "2026-12-14T01:59:00.108443Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.230",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7051,
-        "unique_usernames": 1313,
-        "unique_passwords": 222,
+        "attempt_count": 7071,
+        "unique_usernames": 1318,
+        "unique_passwords": 227,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:15:55.015331Z",
-        "last_seen": "2026-12-14T01:01:43.471728Z",
+        "last_seen": "2026-12-14T01:53:31.407199Z",
         "success_count": 0
       },
       {
         "ip": "167.148.195.135",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7047,
-        "unique_usernames": 1333,
-        "unique_passwords": 235,
+        "attempt_count": 7063,
+        "unique_usernames": 1336,
+        "unique_passwords": 238,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:13:06.287681Z",
-        "last_seen": "2026-12-14T01:02:48.997103Z",
+        "last_seen": "2026-12-14T01:54:38.825326Z",
         "success_count": 0
       },
       {
         "ip": "96.62.218.229",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 7002,
-        "unique_usernames": 1291,
-        "unique_passwords": 235,
+        "attempt_count": 7022,
+        "unique_usernames": 1296,
+        "unique_passwords": 240,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:20:17.799397Z",
-        "last_seen": "2026-12-14T00:53:32.724320Z",
+        "last_seen": "2026-12-14T02:02:48.107053Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.153",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6965,
-        "unique_usernames": 1299,
-        "unique_passwords": 269,
+        "attempt_count": 6989,
+        "unique_usernames": 1305,
+        "unique_passwords": 275,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:06:00.100421Z",
-        "last_seen": "2026-12-14T01:01:37.330754Z",
+        "last_seen": "2026-12-14T01:56:43.850945Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.156",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6905,
-        "unique_usernames": 1310,
-        "unique_passwords": 262,
+        "attempt_count": 6925,
+        "unique_usernames": 1315,
+        "unique_passwords": 267,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:13:51.188457Z",
-        "last_seen": "2026-12-14T00:57:55.121864Z",
+        "last_seen": "2026-12-14T01:55:25.939538Z",
         "success_count": 0
       },
       {
         "ip": "94.26.36.159",
         "asn": "AS211443",
         "asn_name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
-        "attempt_count": 6768,
-        "unique_usernames": 1267,
-        "unique_passwords": 285,
+        "attempt_count": 6788,
+        "unique_usernames": 1272,
+        "unique_passwords": 290,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:18:31.344722Z",
-        "last_seen": "2026-12-14T01:03:03.681035Z",
+        "last_seen": "2026-12-14T02:04:40.320765Z",
         "success_count": 0
       },
       {
         "ip": "96.62.224.5",
         "asn": "AS207043",
         "asn_name": "DEDIK-IO DEDIK SERVICES LIMITED",
-        "attempt_count": 6670,
-        "unique_usernames": 1232,
-        "unique_passwords": 190,
+        "attempt_count": 6686,
+        "unique_usernames": 1236,
+        "unique_passwords": 194,
         "honeypots": [
           "panospot:honeypot-01"
         ],
         "first_seen": "2026-11-22T10:11:28.130564Z",
-        "last_seen": "2026-12-14T01:02:22.015201Z",
+        "last_seen": "2026-12-14T01:52:55.146106Z",
         "success_count": 0
       }
     ],
@@ -2998,7 +2998,7 @@
       {
         "username": "support",
         "password": "support",
-        "count": 1827,
+        "count": 1828,
         "sources": [
           "fortipot:honeypot-01",
           "panospot:honeypot-01",
@@ -3289,6 +3289,22 @@
         ]
       },
       {
+        "username": "jaguar",
+        "password": "jaguar",
+        "count": 179,
+        "sources": [
+          "bigippot:honeypot-01"
+        ]
+      },
+      {
+        "username": "psycho",
+        "password": "psycho",
+        "count": 179,
+        "sources": [
+          "bigippot:honeypot-01"
+        ]
+      },
+      {
         "username": "admin",
         "password": "zzz1314",
         "count": 178,
@@ -3483,41 +3499,21 @@
         "sources": [
           "bigippot:honeypot-01"
         ]
-      },
-      {
-        "username": "baza",
-        "password": "baza",
-        "count": 165,
-        "sources": [
-          "bigippot:honeypot-01",
-          "fortipot:honeypot-01",
-          "panospot:honeypot-01"
-        ]
-      },
-      {
-        "username": "lena",
-        "password": "lena",
-        "count": 165,
-        "sources": [
-          "bigippot:honeypot-01",
-          "fortipot:honeypot-01",
-          "panospot:honeypot-01"
-        ]
       }
     ]
   },
   "top_user_agents": [
     {
       "user_agent": "workroom-data-collector/1",
-      "count": 1482916
+      "count": 1482920
     },
     {
       "user_agent": "Mozilla/5.0",
-      "count": 645167
+      "count": 645325
     },
     {
       "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15",
-      "count": 112298
+      "count": 113241
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
@@ -3525,14 +3521,14 @@
     },
     {
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-      "count": 54735
+      "count": 54912
     }
   ],
   "method_counts": {
-    "OTHER": 1497237,
-    "POST": 1478636,
-    "GET": 416098,
-    "SSH": 194282,
+    "OTHER": 1497261,
+    "POST": 1481408,
+    "GET": 417642,
+    "SSH": 194284,
     "CONNECT": 1338,
     "HEAD": 832,
     "OPTIONS": 660,
@@ -3551,32 +3547,32 @@
     {
       "path": "/global-protect/login.esp",
       "source": "panospot:honeypot-01",
-      "count": 300183
+      "count": 300437
     },
     {
       "path": "/global-protect/getconfig.esp",
       "source": "panospot:honeypot-01",
-      "count": 199962
+      "count": 200461
     },
     {
       "path": "/ssl-vpn/getconfig.esp",
       "source": "panospot:honeypot-01",
-      "count": 199518
+      "count": 200016
     },
     {
       "path": "/",
       "source": "sshppot:honeypot-01",
-      "count": 192797
+      "count": 192799
     },
     {
       "path": "/global-protect/login.esp",
       "source": "bigippot:honeypot-01",
-      "count": 115822
+      "count": 116769
     },
     {
       "path": "/ssl-vpn/login.esp",
       "source": "panospot:honeypot-01",
-      "count": 100471
+      "count": 100723
     },
     {
       "path": "/logincheck",
@@ -3586,37 +3582,37 @@
     {
       "path": "/",
       "source": "bigippot:honeypot-01",
-      "count": 44323
+      "count": 44648
     },
     {
       "path": "/tmui/login.jsp",
       "source": "bigippot:honeypot-01",
-      "count": 41003
+      "count": 41319
     },
     {
       "path": "/global-protect/getconfig.php",
       "source": "bigippot:honeypot-01",
-      "count": 35916
+      "count": 36224
     },
     {
       "path": "/boaform/adminformLogout//boaform/admin/login.asp",
       "source": "sharepointpot:honeypot-01",
-      "count": 9393
+      "count": 9480
     },
     {
       "path": "/",
       "source": "fortipot:honeypot-01",
-      "count": 9115
+      "count": 9125
     },
     {
       "path": "/boaform/adminformLogout//boaform/admin/formSysCmd",
       "source": "sharepointpot:honeypot-01",
-      "count": 8316
+      "count": 8385
     },
     {
       "path": "/",
       "source": "centrestackpot:honeypot-01",
-      "count": 7305
+      "count": 7311
     },
     {
       "path": "/remote/login",
@@ -3626,28 +3622,28 @@
     {
       "path": "/session_end",
       "source": "rdppot:honeypot-01",
-      "count": 5660
+      "count": 5670
     },
     {
       "path": "/connect",
       "source": "rdppot:honeypot-01",
-      "count": 5633
+      "count": 5643
     },
     {
       "path": "/dana-na/auth/url_default/welcome.cgi",
       "source": "ivantipot:honeypot-01",
-      "count": 4217
+      "count": 4219
     },
     {
       "path": "/",
       "source": "front:honeypot-01",
-      "count": 3906
+      "count": 3907
     }
   ],
   "cve_attempts": [
     {
       "cve": "CVE-2026-142748",
-      "count": 13443,
+      "count": 13507,
       "sources": [
         "bigippot:honeypot-01",
         "centrestackpot:honeypot-01",
@@ -3681,7 +3677,7 @@
     },
     {
       "cve": "CVE-2026-105519",
-      "count": 7201,
+      "count": 7265,
       "sources": [
         "bigippot:honeypot-01",
         "centrestackpot:honeypot-01",
@@ -4584,7 +4580,7 @@
     }
   ],
   "cve_severity_counts": {
-    "Critical": 28491,
+    "Critical": 28619,
     "High": 7688
   },
   "top_asns": [
@@ -4593,7 +4589,7 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "ip_count": 75,
-      "event_count": 366396
+      "event_count": 367339
     },
     {
       "asn": "AS16509",
@@ -4614,49 +4610,49 @@
       "name": "AAA-AS Alferov Aleksey Aleksandrovich",
       "country": "RU",
       "ip_count": 13,
-      "event_count": 135022
+      "event_count": 135390
     },
     {
       "asn": "AS210328",
       "name": "ALMAZ AO ALMAZ",
       "country": "RU",
       "ip_count": 10,
-      "event_count": 113522
+      "event_count": 113590
     },
     {
       "asn": "AS211443",
       "name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
       "country": "HK",
       "ip_count": 15,
-      "event_count": 103113
+      "event_count": 103410
     },
     {
       "asn": "AS263735",
       "name": "AS263735 - SOCIEDAD BUENA HOSTING, S.A.",
       "country": "HN",
       "ip_count": 368,
-      "event_count": 95306
+      "event_count": 96364
     },
     {
       "asn": "AS135388",
       "name": "RPL-HK - RMP Protection Limited",
       "country": "HK",
       "ip_count": 8,
-      "event_count": 68897
+      "event_count": 69084
     },
     {
       "asn": "AS44589",
       "name": "Zenlayer DIGITAL NETWORK S.R.L.",
       "country": "MD",
-      "ip_count": 7,
-      "event_count": 46682
+      "ip_count": 8,
+      "event_count": 46723
     },
     {
       "asn": "AS52393",
       "name": "AS52393 - Corporacion Dana S.A.",
       "country": "HN",
       "ip_count": 78,
-      "event_count": 46437
+      "event_count": 46607
     },
     {
       "asn": "AS41032",
@@ -4670,7 +4666,7 @@
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "ip_count": 59,
-      "event_count": 39202
+      "event_count": 39321
     },
     {
       "asn": "AS47846",
@@ -4683,8 +4679,8 @@
       "asn": "AS396982",
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
-      "ip_count": 1423,
-      "event_count": 34973
+      "ip_count": 1427,
+      "event_count": 34985
     },
     {
       "asn": "AS47583",
@@ -4698,7 +4694,7 @@
       "name": "AS263740 - Corporacion Laceibanetsociety",
       "country": "HN",
       "ip_count": 78,
-      "event_count": 29797
+      "event_count": 30143
     },
     {
       "asn": "AS4766",
@@ -4735,8 +4731,8 @@
       "name": "DEDIK-IO DEDIK SERVICES LIMITED",
       "country": "GB",
       "score": 100.0,
-      "event_count": 366396,
-      "credential_events": 207731,
+      "event_count": 367339,
+      "credential_events": 208270,
       "cve_events": 147
     },
     {
@@ -4744,8 +4740,8 @@
       "name": "TECHTIES-AS TechTies Inc.",
       "country": "SC",
       "score": 100.0,
-      "event_count": 39202,
-      "credential_events": 20043,
+      "event_count": 39321,
+      "credential_events": 20105,
       "cve_events": 74
     },
     {
@@ -4753,7 +4749,7 @@
       "name": "GOOGLE-CLOUD-PLATFORM - Google LLC",
       "country": "US",
       "score": 100.0,
-      "event_count": 34973,
+      "event_count": 34985,
       "credential_events": 133,
       "cve_events": 178
     },
@@ -4834,8 +4830,8 @@
       "name": "SINOWORLDWIDE SINO WORLDWIDE TRADING LIMITED",
       "country": "HK",
       "score": 99.6,
-      "event_count": 103113,
-      "credential_events": 58157,
+      "event_count": 103410,
+      "credential_events": 58326,
       "cve_events": 37
     },
     {
@@ -4861,16 +4857,16 @@
       "name": "AS52393 - Corporacion Dana S.A.",
       "country": "HN",
       "score": 95.0,
-      "event_count": 46437,
-      "credential_events": 23512,
+      "event_count": 46607,
+      "credential_events": 23596,
       "cve_events": 63
     },
     {
       "asn": "AS135377",
       "name": "UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
       "country": "HK",
-      "score": 94.9,
-      "event_count": 2452,
+      "score": 94.91,
+      "event_count": 2454,
       "credential_events": 342,
       "cve_events": 185
     },
@@ -4912,38 +4908,38 @@
     }
   ],
   "events_by_country": {
-    "US": 697334,
-    "GB": 416811,
-    "RU": 268268,
-    "HK": 236563,
-    "HN": 205793,
+    "US": 698286,
+    "GB": 417770,
+    "RU": 268708,
+    "HK": 237050,
+    "HN": 207410,
     "DE": 109300,
-    "CN": 78262,
-    "MD": 47951,
+    "CN": 78265,
+    "MD": 47992,
     "IQ": 45900,
-    "SC": 40724,
+    "SC": 40843,
     "CY": 31874,
     "FR": 30427,
     "KR": 30421,
     "TW": 24096,
-    "RO": 23008,
-    "TR": 16184,
+    "RO": 23009,
+    "TR": 16188,
     "IL": 14447,
-    "SG": 13213,
-    "NL": 11587,
+    "SG": 13214,
+    "NL": 11589,
     "VN": 10843,
     "ID": 10306,
     "CA": 9671,
-    "ES": 9538,
-    "IN": 9283,
-    "BG": 8686,
+    "ES": 9549,
+    "IN": 9315,
+    "BG": 8693,
     "AU": 8425,
     "IT": 7601,
     "MY": 7256,
-    "AR": 7016,
-    "BR": 6454,
+    "AR": 7097,
+    "BR": 6458,
     "PH": 5178,
-    "JP": 5027,
+    "JP": 5029,
     "CH": 4793,
     "TH": 4398,
     "PL": 4347,
@@ -4951,9 +4947,9 @@
     "GE": 3765,
     "VG": 3748,
     "BE": 3653,
-    "UA": 3573,
+    "UA": 3624,
     "BW": 3371,
-    "BD": 3341,
+    "BD": 3343,
     "SE": 3095,
     "HU": 2683,
     "DK": 2433,
@@ -4966,10 +4962,10 @@
     "MX": 1460,
     "KE": 1427,
     "SK": 1403,
-    "CO": 1390,
+    "CO": 1398,
     "LV": 1384,
-    "VE": 1308,
-    "MZ": 1107,
+    "VE": 1319,
+    "MZ": 1108,
     "MN": 1072,
     "AE": 1040,
     "GR": 951,
@@ -4981,8 +4977,8 @@
     "NZ": 724,
     "NO": 708,
     "PT": 683,
-    "AM": 657,
-    "MA": 614,
+    "AM": 659,
+    "MA": 615,
     "SI": 568,
     "MO": 508,
     "KH": 465,
